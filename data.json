@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-06-09T09:29:03.158263",
+  "generatedAt": "2026-07-22T11:24:54.573925",
   "armaturen": [
     {
       "naam": "Alkmaar 1000",
@@ -7,7 +7,6 @@
       "beschrijving": "Ambachtelijk vervaardigd van koper, met bronzen onderstel, ronde snuiver met bronzen bovenknop, messing hoekornamenten en heldere, slagvaste beglazing.",
       "opzetmaat": "65",
       "aansluitkabel": "3x1mm2 H05BQF 300cm",
-      "dimregime": "AAN-22:00-100%\n22:00-00:00-70%\n00:00-05:00-50%\n05:00-06:00-70%\n06:00-UIT-100%",
       "lichttechnieken": [
         {
           "nummer": "01",
@@ -509,7 +508,6 @@
       "beschrijving": "Ambachtelijk vervaardigd van koper, met bronzen onderstel, ronde snuiver met bronzen bovenknop, messing hoekornamenten en heldere, slagvaste beglazing.",
       "opzetmaat": "97",
       "aansluitkabel": "3x1mm2 H05BQF 300cm",
-      "dimregime": "AAN-22:00-100%\n22:00-00:00-70%\n00:00-05:00-50%\n05:00-06:00-70%\n06:00-UIT-100%",
       "lichttechnieken": [
         {
           "nummer": "01",
@@ -1011,7 +1009,6 @@
       "beschrijving": "Ambachtelijk vervaardigd van koper, met ronde snuiver met bronzen bovenknop en heldere, slagvaste beglazing.",
       "opzetmaat": "20",
       "aansluitkabel": "3x1mm2 H05BQF 300cm",
-      "dimregime": "",
       "lichttechnieken": [
         {
           "nummer": "01",
@@ -1033,7 +1030,6 @@
       "beschrijving": "Ambachtelijk vervaardigd van koper, met ronde snuiver met bronzen bovenknop en heldere, slagvaste beglazing.",
       "opzetmaat": "20",
       "aansluitkabel": "3x1mm2 H05BQF 300cm",
-      "dimregime": "",
       "lichttechnieken": [
         {
           "nummer": "01",
@@ -1055,7 +1051,6 @@
       "beschrijving": "Uitvoering Elegance hangend, ambachtelijk vervaardigd van koper, met ronde snuiver met messing bovenknop en heldere, slagvaste beglazing.",
       "opzetmaat": "63",
       "aansluitkabel": "3x1mm2 H05BQF 300cm",
-      "dimregime": "AAN-22:00-100%\n22:00-00:00-70%\n00:00-05:00-50%\n05:00-06:00-70%\n06:00-UIT-100%",
       "lichttechnieken": [
         {
           "nummer": "01",
@@ -1621,7 +1616,6 @@
       "beschrijving": "Uitvoering Elegance staand, ambachtelijk vervaardigd van koper, met RVS onderstel, ronde snuiver met messing bovenknop en heldere, slagvaste beglazing.",
       "opzetmaat": "63",
       "aansluitkabel": "3x1mm2 H05BQF 300cm",
-      "dimregime": "AAN-22:00-100%\n22:00-00:00-70%\n00:00-05:00-50%\n05:00-06:00-70%\n06:00-UIT-100%",
       "lichttechnieken": [
         {
           "nummer": "01",
@@ -2187,7 +2181,6 @@
       "beschrijving": "Ronde koperen kap met in RAL6009 gelakte messing draagstangen en onderstel. Onderkant bovenkap is messing gelakt in RAL9010. Inclusief speciale LED lichtunit 3000 lumen / 3000K in de kap, met ingesteld dimregime.",
       "opzetmaat": null,
       "aansluitkabel": "",
-      "dimregime": "",
       "lichttechnieken": []
     },
     {
@@ -2196,7 +2189,6 @@
       "beschrijving": "Ambachtelijk vervaardigd van koper, met RVS onderstel, gietijzeren ringen en ronde snuiver met messing bovenknop en heldere, slagvaste beglazing.",
       "opzetmaat": "76",
       "aansluitkabel": "3x1mm2 H05BQF 300cm",
-      "dimregime": "AAN-22:00-100%\n22:00-00:00-70%\n00:00-05:00-50%\n05:00-06:00-70%\n06:00-UIT-100%",
       "lichttechnieken": [
         {
           "nummer": "01",
@@ -2634,7 +2626,6 @@
       "beschrijving": "Ambachtelijk vervaardigd van koper, met E27 fitting op de bodem, gepolijste messing spiegel en heldere, slagvaste beglazing.",
       "opzetmaat": null,
       "aansluitkabel": "3x1mm2 H05BQF 300cm",
-      "dimregime": "",
       "lichttechnieken": [
         {
           "nummer": "01",
@@ -2656,7 +2647,6 @@
       "beschrijving": "Ambachtelijk vervaardigd van koper, met RVS onderstel, gietijzeren ringen, messing bovenknop en heldere, slagvaste beglazing.",
       "opzetmaat": "67",
       "aansluitkabel": "3x1mm2 H05BQF 300cm",
-      "dimregime": "AAN-22:00-100%\n22:00-00:00-70%\n00:00-05:00-50%\n05:00-06:00-70%\n06:00-UIT-100%",
       "lichttechnieken": [
         {
           "nummer": "01",
@@ -3158,7 +3148,6 @@
       "beschrijving": "Ambachtelijk vervaardigd van koper, met heldere slagvaste beglazing.",
       "opzetmaat": "67",
       "aansluitkabel": "3x1mm2 H05BQF 300cm",
-      "dimregime": "AAN-22:00-100%\n22:00-00:00-70%\n00:00-05:00-50%\n05:00-06:00-70%\n06:00-UIT-100%",
       "lichttechnieken": [
         {
           "nummer": "31",
@@ -3424,7 +3413,6 @@
       "beschrijving": "Uitvoering Modern, ambachtelijk vervaardigd van koper, met RVS onderstel, ronde snuiver met bronzen bovenknop en heldere, slagvaste beglazing.",
       "opzetmaat": "65",
       "aansluitkabel": "3x1mm2 H05BQF 300cm",
-      "dimregime": "AAN-22:00-100%\n22:00-00:00-70%\n00:00-05:00-50%\n05:00-06:00-70%\n06:00-UIT-100%",
       "lichttechnieken": [
         {
           "nummer": "01",
@@ -3990,7 +3978,6 @@
       "beschrijving": "Uitvoering Klassiek, ambachtelijk vervaardigd van koper, met bonzen onderstel, ronde snuiver met bronzen bovenknop en heldere, slagvaste beglazing.",
       "opzetmaat": "65",
       "aansluitkabel": "3x1mm2 H05BQF 300cm",
-      "dimregime": "AAN-22:00-100%\n22:00-00:00-70%\n00:00-05:00-50%\n05:00-06:00-70%\n06:00-UIT-100%",
       "lichttechnieken": [
         {
           "nummer": "01",
@@ -4556,7 +4543,6 @@
       "beschrijving": "Ambachtelijk vervaardigd van koper, met ronde snuiver met ronde snuiver met messing bovenknop en heldere, slagvaste beglazing.",
       "opzetmaat": "77",
       "aansluitkabel": "3x1mm2 H05BQF 300cm",
-      "dimregime": "",
       "lichttechnieken": [
         {
           "nummer": "01",
@@ -4578,7 +4564,6 @@
       "beschrijving": "Ambachtelijk vervaardigd van koper, met ronde snuiver met ronde snuiver met messing bovenknop en heldere, slagvaste beglazing.",
       "opzetmaat": "48",
       "aansluitkabel": "3x1mm2 H05BQF 300cm",
-      "dimregime": "",
       "lichttechnieken": [
         {
           "nummer": "01",
@@ -4600,7 +4585,6 @@
       "beschrijving": "Ambachtelijk vervaardigd van koper, met ronde snuiver met bronzen bovenknop en heldere, slagvaste beglazing.",
       "opzetmaat": null,
       "aansluitkabel": "3x1mm2 H05BQF 300cm",
-      "dimregime": "",
       "lichttechnieken": [
         {
           "nummer": "01",
@@ -4622,7 +4606,6 @@
       "beschrijving": "Hangende uitvoering, ambachtelijk vervaardigd van koper, met ronde snuiver met bronzen bovenknop en heldere, slagvaste beglazing.",
       "opzetmaat": "50",
       "aansluitkabel": "3x1mm2 H05BQF 300cm",
-      "dimregime": "AAN-22:00-100%\n22:00-00:00-70%\n00:00-05:00-50%\n05:00-06:00-70%\n06:00-UIT-100%",
       "lichttechnieken": [
         {
           "nummer": "01",
@@ -4868,7 +4851,6 @@
       "beschrijving": "Ambachtelijk vervaardigd van koper, met E27 fitting op de bodem, gepolijste messing spiegel en heldere, slagvaste beglazing.",
       "opzetmaat": null,
       "aansluitkabel": "3x1mm2 H05BQF 300cm",
-      "dimregime": "",
       "lichttechnieken": [
         {
           "nummer": "01",
@@ -4890,7 +4872,6 @@
       "beschrijving": "Uitvoering Basic, ambachtelijk vervaardigd van koper, met bronzen onderstel, vierkante snuiver met bronzen vlamknop en heldere, slagvaste beglazing.",
       "opzetmaat": "65",
       "aansluitkabel": "3x1mm2 H05BQF 300cm",
-      "dimregime": "AAN-22:00-100%\n22:00-00:00-70%\n00:00-05:00-50%\n05:00-06:00-70%\n06:00-UIT-100%",
       "lichttechnieken": [
         {
           "nummer": "01",
@@ -5456,7 +5437,6 @@
       "beschrijving": "Uitvoering Elegance, ambachtelijk vervaardigd van koper, met bronzen onderstel, vierkante snuiver met bronzen vlamknop en heldere, slagvaste beglazing.",
       "opzetmaat": "65",
       "aansluitkabel": "3x1mm2 H05BQF 300cm",
-      "dimregime": "AAN-22:00-100%\n22:00-00:00-70%\n00:00-05:00-50%\n05:00-06:00-70%\n06:00-UIT-100%",
       "lichttechnieken": [
         {
           "nummer": "01",
@@ -6022,7 +6002,6 @@
       "beschrijving": "Uitvoering Basic, ambachtelijk vervaardigd van koper, met bronzen onderstel, ronde snuiver met bronzen kroonknop en heldere, slagvaste beglazing.",
       "opzetmaat": "65",
       "aansluitkabel": "3x1mm2 H05BQF 300cm",
-      "dimregime": "AAN-22:00-100%\n22:00-00:00-70%\n00:00-05:00-50%\n05:00-06:00-70%\n06:00-UIT-100%",
       "lichttechnieken": [
         {
           "nummer": "01",
@@ -6588,7 +6567,6 @@
       "beschrijving": "Uitvoering Elegance, ambachtelijk vervaardigd van koper, met bronzen onderstel, ronde snuiver met bronzen kroonknop en heldere, slagvaste beglazing.",
       "opzetmaat": "65",
       "aansluitkabel": "3x1mm2 H05BQF 300cm",
-      "dimregime": "AAN-22:00-100%\n22:00-00:00-70%\n00:00-05:00-50%\n05:00-06:00-70%\n06:00-UIT-100%",
       "lichttechnieken": [
         {
           "nummer": "01",
@@ -7154,7 +7132,6 @@
       "beschrijving": "Ambachtelijk vervaardigd van koper, uitgerust met een originele (imitatie) olielamp en heldere, slagvaste beglazing. Geschikt voor een vierkante mast van 140x140mm.",
       "opzetmaat": "141",
       "aansluitkabel": "3x1mm2 H05BQF 300cm",
-      "dimregime": "AAN-22:00-100%\n22:00-00:00-70%\n00:00-05:00-50%\n05:00-06:00-70%\n06:00-UIT-100%",
       "lichttechnieken": [
         {
           "nummer": "41",
@@ -7324,7 +7301,6 @@
       "beschrijving": "Ambachtelijk vervaardigd van koper, met ronde snuiver en heldere, slagvaste beglazing. Geschikt voor een vierkante mast van 110x110mm.",
       "opzetmaat": "110",
       "aansluitkabel": "3x1mm2 H05BQF 300cm",
-      "dimregime": "AAN-22:00-100%\n22:00-00:00-70%\n00:00-05:00-50%\n05:00-06:00-70%\n06:00-UIT-100%",
       "lichttechnieken": [
         {
           "nummer": "01",
@@ -7506,7 +7482,6 @@
       "beschrijving": "Ambachtelijk vervaardigd van koper, met RVS onderstel en heldere, slagvaste beglazing.",
       "opzetmaat": "43",
       "aansluitkabel": "3x1mm2 H05BQF 300cm",
-      "dimregime": "AAN-22:00-100%\n22:00-00:00-70%\n00:00-05:00-50%\n05:00-06:00-70%\n06:00-UIT-100%",
       "lichttechnieken": [
         {
           "nummer": "01",
@@ -8008,7 +7983,6 @@
       "beschrijving": "Ambachtelijk vervaardigd van koper, met E27 fitting op de bodem en heldere, slagvaste beglazing.",
       "opzetmaat": null,
       "aansluitkabel": "3x1mm2 H05BQF 300cm",
-      "dimregime": "AAN-22:00-100%\n22:00-00:00-70%\n00:00-05:00-50%\n05:00-06:00-70%\n06:00-UIT-100%",
       "lichttechnieken": [
         {
           "nummer": "41",
@@ -8190,7 +8164,6 @@
       "beschrijving": "Uitvoering Elegance, ambachtelijk vervaardigd van koper, met ronde snuiver met bronzen bovenknop en heldere, slagvaste beglazing.",
       "opzetmaat": "155",
       "aansluitkabel": "3x1mm2 H05BQF 300cm",
-      "dimregime": "AAN-22:00-100%\n22:00-00:00-70%\n00:00-05:00-50%\n05:00-06:00-70%\n06:00-UIT-100%",
       "lichttechnieken": [
         {
           "nummer": "01",
@@ -8692,7 +8665,6 @@
       "beschrijving": "Ambachtelijk vervaardigd van koper, met ronde snuiver met bronzen bovenknop en heldere, slagvaste beglazing.",
       "opzetmaat": null,
       "aansluitkabel": "3x1mm2 H05BQF 300cm",
-      "dimregime": "AAN-22:00-100%\n22:00-00:00-70%\n00:00-05:00-50%\n05:00-06:00-70%\n06:00-UIT-100%",
       "lichttechnieken": [
         {
           "nummer": "01",
@@ -8874,7 +8846,6 @@
       "beschrijving": "Uitvoering Basic, ambachtelijk vervaardigd van koper, met bronzen onderstel, vierkante snuiver met bronzen puntknop en heldere, slagvaste beglazing.",
       "opzetmaat": "65",
       "aansluitkabel": "3x1mm2 H05BQF 300cm",
-      "dimregime": "AAN-22:00-100%\n22:00-00:00-70%\n00:00-05:00-50%\n05:00-06:00-70%\n06:00-UIT-100%",
       "lichttechnieken": [
         {
           "nummer": "01",
@@ -9440,7 +9411,6 @@
       "beschrijving": "Uitvoering Elegance, ambachtelijk vervaardigd van koper, met bronzen onderstel, vierkante snuiver met bronzen puntknop en heldere, slagvaste beglazing.",
       "opzetmaat": "65",
       "aansluitkabel": "3x1mm2 H05BQF 300cm",
-      "dimregime": "AAN-22:00-100%\n22:00-00:00-70%\n00:00-05:00-50%\n05:00-06:00-70%\n06:00-UIT-100%",
       "lichttechnieken": [
         {
           "nummer": "01",
@@ -10006,7 +9976,6 @@
       "beschrijving": "Ambachtelijk vervaardigd van koper, met vierkante snuiver met messing bovenknop \"dobber\" en heldere, slagvaste beglazing.",
       "opzetmaat": "63",
       "aansluitkabel": "3x1mm2 H05BQF 300cm",
-      "dimregime": "AAN-22:00-100%\n22:00-00:00-70%\n00:00-05:00-50%\n05:00-06:00-70%\n06:00-UIT-100%",
       "lichttechnieken": [
         {
           "nummer": "01",
@@ -10572,7 +10541,6 @@
       "beschrijving": "Ambachtelijk vervaardigd van koper, met E27 fitting op de bodem, gepolijste messing spiegel en heldere, slagvaste beglazing.",
       "opzetmaat": null,
       "aansluitkabel": "3x1mm2 H05BQF 300cm",
-      "dimregime": "",
       "lichttechnieken": [
         {
           "nummer": "01",
@@ -10594,7 +10562,6 @@
       "beschrijving": "Hangende uitvoering, ambachtelijk vervaardigd van koper, met ronde snuiver en heldere, slagvaste beglazing.",
       "opzetmaat": null,
       "aansluitkabel": "3x1mm2 H05BQF 300cm",
-      "dimregime": "AAN-22:00-100%\n22:00-00:00-70%\n00:00-05:00-50%\n05:00-06:00-70%\n06:00-UIT-100%",
       "lichttechnieken": [
         {
           "nummer": "01",
@@ -10840,7 +10807,6 @@
       "beschrijving": "Staande uitvoering, ambachtelijk vervaardigd van koper, met ronde snuiver en heldere, slagvaste beglazing.",
       "opzetmaat": null,
       "aansluitkabel": "3x1mm2 H05BQF 300cm",
-      "dimregime": "AAN-22:00-100%\n22:00-00:00-70%\n00:00-05:00-50%\n05:00-06:00-70%\n06:00-UIT-100%",
       "lichttechnieken": [
         {
           "nummer": "01",
@@ -11086,7 +11052,6 @@
       "beschrijving": "Ambachtelijk vervaardigd van koper, met E27 fitting in de kap, gepolijste messing spiegel en heldere, slagvaste beglazing.",
       "opzetmaat": null,
       "aansluitkabel": "3x1mm2 H05BQF 300cm",
-      "dimregime": "",
       "lichttechnieken": [
         {
           "nummer": "01",
@@ -11108,7 +11073,6 @@
       "beschrijving": "Ambachtelijk vervaardigd van messing, buitenkant gelakt in RAL6012, binnenkant gelakt in RAL9016 en voorzien van heldere, slagvaste beglazing.",
       "opzetmaat": null,
       "aansluitkabel": "3x1mm2 H05BQF 300cm",
-      "dimregime": "AAN-22:00-100%\n22:00-00:00-70%\n00:00-05:00-50%\n05:00-06:00-70%\n06:00-UIT-100%",
       "lichttechnieken": [
         {
           "nummer": "01",
@@ -11290,7 +11254,6 @@
       "beschrijving": "Uitvoering Elegance, ambachtelijk vervaardigd van koper, met achthoekige snuiver, bronzen bovenknop, bronzen onderstel, en heldere, slagvaste beglazing.",
       "opzetmaat": "65",
       "aansluitkabel": "3x1mm2 H05BQF 300cm",
-      "dimregime": "AAN-22:00-100%\n22:00-00:00-70%\n00:00-05:00-50%\n05:00-06:00-70%\n06:00-UIT-100%",
       "lichttechnieken": [
         {
           "nummer": "01",
@@ -11792,7 +11755,6 @@
       "beschrijving": "Ambachtelijk vervaardigd van koper, met RVS onderstel, gietijzeren ringen en ronde snuiver met messing bovenknop en heldere, slagvaste beglazing.",
       "opzetmaat": "67",
       "aansluitkabel": "3x1mm2 H05BQF 300cm",
-      "dimregime": "AAN-22:00-100%\n22:00-00:00-70%\n00:00-05:00-50%\n05:00-06:00-70%\n06:00-UIT-100%",
       "lichttechnieken": [
         {
           "nummer": "01",
@@ -12358,7 +12320,6 @@
       "beschrijving": "Ambachtelijk vervaardigd van koper, met messing onder- en bovenknoppen en heldere, slagvaste beglazing",
       "opzetmaat": "58",
       "aansluitkabel": "3x1mm2 H05BQF 300cm",
-      "dimregime": "AAN-22:00-100%\n22:00-00:00-70%\n00:00-05:00-50%\n05:00-06:00-70%\n06:00-UIT-100%",
       "lichttechnieken": [
         {
           "nummer": "01",
@@ -12860,7 +12821,6 @@
       "beschrijving": "Ambachtelijk vervaardigd van koper, met messing onder- en bovenknoppen en heldere, slagvaste beglazing",
       "opzetmaat": "50",
       "aansluitkabel": "3x1mm2 H05BQF 300cm",
-      "dimregime": "AAN-22:00-100%\n22:00-00:00-70%\n00:00-05:00-50%\n05:00-06:00-70%\n06:00-UIT-100%",
       "lichttechnieken": [
         {
           "nummer": "01",
@@ -13362,7 +13322,6 @@
       "beschrijving": "Ambachtelijk vervaardigd van koper, met messing onder- en bovenknoppen en heldere, slagvaste beglazing",
       "opzetmaat": "25",
       "aansluitkabel": "3x1mm2 H05BQF 300cm",
-      "dimregime": "AAN-22:00-100%\n22:00-00:00-70%\n00:00-05:00-50%\n05:00-06:00-70%\n06:00-UIT-100%",
       "lichttechnieken": [
         {
           "nummer": "01",
@@ -13608,7 +13567,6 @@
       "beschrijving": "Ambachtelijk vervaardigd van koper, met messing onder- en bovenknoppen en heldere, slagvaste beglazing",
       "opzetmaat": null,
       "aansluitkabel": "3x1mm2 H05BQF 300cm",
-      "dimregime": "AAN-22:00-100%\n22:00-00:00-70%\n00:00-05:00-50%\n05:00-06:00-70%\n06:00-UIT-100%",
       "lichttechnieken": [
         {
           "nummer": "01",
@@ -13790,7 +13748,6 @@
       "beschrijving": "Ambachtelijk vervaardigd van koper, met messing onder- en bovenknoppen en heldere, slagvaste beglazing",
       "opzetmaat": null,
       "aansluitkabel": "3x1mm2 H05BQF 300cm",
-      "dimregime": "",
       "lichttechnieken": [
         {
           "nummer": "01",
