@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-07-22T11:24:54.573925",
+  "generatedAt": "2026-11-20T12:58:56.916279",
   "armaturen": [
     {
       "naam": "Alkmaar 1000",
@@ -22,7 +22,7 @@
         },
         {
           "nummer": "21",
-          "naam": "ND-LED symmetrisch",
+          "naam": "ND-LED, symmetrisch",
           "isE27": false,
           "ltBeschrijving": "",
           "kleuren": [
@@ -54,7 +54,7 @@
         },
         {
           "nummer": "22",
-          "naam": "ND-LED asymmetrisch",
+          "naam": "ND-LED, asymmetrisch",
           "isE27": false,
           "ltBeschrijving": "",
           "kleuren": [
@@ -86,7 +86,7 @@
         },
         {
           "nummer": "41",
-          "naam": "FastFlex I",
+          "naam": "FastFlex I, asymmetrisch",
           "isE27": false,
           "ltBeschrijving": "",
           "kleuren": [
@@ -118,7 +118,7 @@
         },
         {
           "nummer": "42",
-          "naam": "FastFlex II",
+          "naam": "FastFlex II, asymmetrisch",
           "isE27": false,
           "ltBeschrijving": "",
           "kleuren": [
@@ -150,7 +150,7 @@
         },
         {
           "nummer": "43",
-          "naam": "FastFlex III",
+          "naam": "FastFlex III, asymmetrisch",
           "isE27": false,
           "ltBeschrijving": "",
           "kleuren": [
@@ -182,7 +182,7 @@
         },
         {
           "nummer": "44",
-          "naam": "FastFlex IV",
+          "naam": "FastFlex IV, asymmetrisch",
           "isE27": false,
           "ltBeschrijving": "",
           "kleuren": [
@@ -214,7 +214,7 @@
         },
         {
           "nummer": "45",
-          "naam": "FastFlex V",
+          "naam": "FastFlex V, symmetrisch",
           "isE27": false,
           "ltBeschrijving": "",
           "kleuren": [
@@ -246,7 +246,7 @@
         },
         {
           "nummer": "31",
-          "naam": "CircuLux symmetrisch",
+          "naam": "CircuLux, symmetrisch",
           "isE27": false,
           "ltBeschrijving": "",
           "kleuren": [
@@ -278,7 +278,7 @@
         },
         {
           "nummer": "32",
-          "naam": "CircuLux asymmetrisch",
+          "naam": "CircuLux, asymmetrisch",
           "isE27": false,
           "ltBeschrijving": "",
           "kleuren": [
@@ -310,7 +310,7 @@
         },
         {
           "nummer": "71",
-          "naam": "NU-LED symmetrisch",
+          "naam": "NU-LED met reflector, symmetrische spiegel",
           "isE27": false,
           "ltBeschrijving": "",
           "kleuren": [
@@ -342,7 +342,7 @@
         },
         {
           "nummer": "72",
-          "naam": "NU-LED asymmetrisch",
+          "naam": "NU-LED met reflector, asymmetrische spiegel",
           "isE27": false,
           "ltBeschrijving": "",
           "kleuren": [
@@ -374,7 +374,7 @@
         },
         {
           "nummer": "73",
-          "naam": "NU-LED met tube, symmetrisch",
+          "naam": "NU-LED met tube, symmetrische spiegel",
           "isE27": false,
           "ltBeschrijving": "",
           "kleuren": [
@@ -406,7 +406,7 @@
         },
         {
           "nummer": "74",
-          "naam": "NU-LED met tube, asymmetrisch",
+          "naam": "NU-LED met tube, asymmetrische spiegel",
           "isE27": false,
           "ltBeschrijving": "",
           "kleuren": [
@@ -438,67 +438,17 @@
         },
         {
           "nummer": "75",
-          "naam": "NU-LED RGBW symmetrisch",
+          "naam": "NU-LED RGBW, symmetrische spiegel",
           "isE27": false,
           "ltBeschrijving": "",
-          "kleuren": [
-            {
-              "naam": "2000K",
-              "nummer": "20"
-            },
-            {
-              "naam": "2200K",
-              "nummer": "22"
-            },
-            {
-              "naam": "2500K",
-              "nummer": "25"
-            },
-            {
-              "naam": "2700K",
-              "nummer": "27"
-            },
-            {
-              "naam": "3000K",
-              "nummer": "30"
-            },
-            {
-              "naam": "4000K",
-              "nummer": "40"
-            }
-          ]
+          "kleuren": []
         },
         {
           "nummer": "76",
-          "naam": "NU-LED RGBW asymmetrisch",
+          "naam": "NU-LED RGBW, asymmetrische spiegel",
           "isE27": false,
           "ltBeschrijving": "",
-          "kleuren": [
-            {
-              "naam": "2000K",
-              "nummer": "20"
-            },
-            {
-              "naam": "2200K",
-              "nummer": "22"
-            },
-            {
-              "naam": "2500K",
-              "nummer": "25"
-            },
-            {
-              "naam": "2700K",
-              "nummer": "27"
-            },
-            {
-              "naam": "3000K",
-              "nummer": "30"
-            },
-            {
-              "naam": "4000K",
-              "nummer": "40"
-            }
-          ]
+          "kleuren": []
         }
       ]
     },
@@ -523,7 +473,7 @@
         },
         {
           "nummer": "21",
-          "naam": "ND-LED symmetrisch",
+          "naam": "ND-LED, symmetrisch",
           "isE27": false,
           "ltBeschrijving": "",
           "kleuren": [
@@ -555,7 +505,7 @@
         },
         {
           "nummer": "22",
-          "naam": "ND-LED asymmetrisch",
+          "naam": "ND-LED, asymmetrisch",
           "isE27": false,
           "ltBeschrijving": "",
           "kleuren": [
@@ -587,7 +537,7 @@
         },
         {
           "nummer": "41",
-          "naam": "FastFlex I",
+          "naam": "FastFlex I, asymmetrisch",
           "isE27": false,
           "ltBeschrijving": "",
           "kleuren": [
@@ -619,7 +569,7 @@
         },
         {
           "nummer": "42",
-          "naam": "FastFlex II",
+          "naam": "FastFlex II, asymmetrisch",
           "isE27": false,
           "ltBeschrijving": "",
           "kleuren": [
@@ -651,7 +601,7 @@
         },
         {
           "nummer": "43",
-          "naam": "FastFlex III",
+          "naam": "FastFlex III, asymmetrisch",
           "isE27": false,
           "ltBeschrijving": "",
           "kleuren": [
@@ -683,7 +633,7 @@
         },
         {
           "nummer": "44",
-          "naam": "FastFlex IV",
+          "naam": "FastFlex IV, asymmetrisch",
           "isE27": false,
           "ltBeschrijving": "",
           "kleuren": [
@@ -715,7 +665,7 @@
         },
         {
           "nummer": "45",
-          "naam": "FastFlex V",
+          "naam": "FastFlex V, symmetrisch",
           "isE27": false,
           "ltBeschrijving": "",
           "kleuren": [
@@ -747,7 +697,7 @@
         },
         {
           "nummer": "31",
-          "naam": "CircuLux symmetrisch",
+          "naam": "CircuLux, symmetrisch",
           "isE27": false,
           "ltBeschrijving": "",
           "kleuren": [
@@ -779,7 +729,7 @@
         },
         {
           "nummer": "32",
-          "naam": "CircuLux asymmetrisch",
+          "naam": "CircuLux, asymmetrisch",
           "isE27": false,
           "ltBeschrijving": "",
           "kleuren": [
@@ -811,7 +761,7 @@
         },
         {
           "nummer": "71",
-          "naam": "NU-LED symmetrisch",
+          "naam": "NU-LED met reflector, symmetrische spiegel",
           "isE27": false,
           "ltBeschrijving": "",
           "kleuren": [
@@ -843,7 +793,7 @@
         },
         {
           "nummer": "72",
-          "naam": "NU-LED asymmetrisch",
+          "naam": "NU-LED met reflector, asymmetrische spiegel",
           "isE27": false,
           "ltBeschrijving": "",
           "kleuren": [
@@ -875,7 +825,7 @@
         },
         {
           "nummer": "73",
-          "naam": "NU-LED met tube, symmetrisch",
+          "naam": "NU-LED met tube, symmetrische spiegel",
           "isE27": false,
           "ltBeschrijving": "",
           "kleuren": [
@@ -907,7 +857,7 @@
         },
         {
           "nummer": "74",
-          "naam": "NU-LED met tube, asymmetrisch",
+          "naam": "NU-LED met tube, asymmetrische spiegel",
           "isE27": false,
           "ltBeschrijving": "",
           "kleuren": [
@@ -939,67 +889,17 @@
         },
         {
           "nummer": "75",
-          "naam": "NU-LED RGBW symmetrisch",
+          "naam": "NU-LED RGBW, symmetrische spiegel",
           "isE27": false,
           "ltBeschrijving": "",
-          "kleuren": [
-            {
-              "naam": "2000K",
-              "nummer": "20"
-            },
-            {
-              "naam": "2200K",
-              "nummer": "22"
-            },
-            {
-              "naam": "2500K",
-              "nummer": "25"
-            },
-            {
-              "naam": "2700K",
-              "nummer": "27"
-            },
-            {
-              "naam": "3000K",
-              "nummer": "30"
-            },
-            {
-              "naam": "4000K",
-              "nummer": "40"
-            }
-          ]
+          "kleuren": []
         },
         {
           "nummer": "76",
-          "naam": "NU-LED RGBW asymmetrisch",
+          "naam": "NU-LED RGBW, asymmetrische spiegel",
           "isE27": false,
           "ltBeschrijving": "",
-          "kleuren": [
-            {
-              "naam": "2000K",
-              "nummer": "20"
-            },
-            {
-              "naam": "2200K",
-              "nummer": "22"
-            },
-            {
-              "naam": "2500K",
-              "nummer": "25"
-            },
-            {
-              "naam": "2700K",
-              "nummer": "27"
-            },
-            {
-              "naam": "3000K",
-              "nummer": "30"
-            },
-            {
-              "naam": "4000K",
-              "nummer": "40"
-            }
-          ]
+          "kleuren": []
         }
       ]
     },
@@ -1066,7 +966,7 @@
         },
         {
           "nummer": "21",
-          "naam": "ND-LED symmetrisch",
+          "naam": "ND-LED, symmetrisch",
           "isE27": false,
           "ltBeschrijving": "",
           "kleuren": [
@@ -1098,7 +998,7 @@
         },
         {
           "nummer": "22",
-          "naam": "ND-LED asymmetrisch",
+          "naam": "ND-LED, asymmetrisch",
           "isE27": false,
           "ltBeschrijving": "",
           "kleuren": [
@@ -1130,7 +1030,7 @@
         },
         {
           "nummer": "41",
-          "naam": "FastFlex I",
+          "naam": "FastFlex I, asymmetrisch",
           "isE27": false,
           "ltBeschrijving": "",
           "kleuren": [
@@ -1162,7 +1062,7 @@
         },
         {
           "nummer": "42",
-          "naam": "FastFlex II",
+          "naam": "FastFlex II, asymmetrisch",
           "isE27": false,
           "ltBeschrijving": "",
           "kleuren": [
@@ -1194,7 +1094,7 @@
         },
         {
           "nummer": "43",
-          "naam": "FastFlex III",
+          "naam": "FastFlex III, asymmetrisch",
           "isE27": false,
           "ltBeschrijving": "",
           "kleuren": [
@@ -1226,7 +1126,7 @@
         },
         {
           "nummer": "44",
-          "naam": "FastFlex IV",
+          "naam": "FastFlex IV, asymmetrisch",
           "isE27": false,
           "ltBeschrijving": "",
           "kleuren": [
@@ -1258,7 +1158,7 @@
         },
         {
           "nummer": "45",
-          "naam": "FastFlex V",
+          "naam": "FastFlex V, symmetrisch",
           "isE27": false,
           "ltBeschrijving": "",
           "kleuren": [
@@ -1290,7 +1190,7 @@
         },
         {
           "nummer": "31",
-          "naam": "CircuLux symmetrisch",
+          "naam": "CircuLux, symmetrisch",
           "isE27": false,
           "ltBeschrijving": "",
           "kleuren": [
@@ -1322,7 +1222,7 @@
         },
         {
           "nummer": "32",
-          "naam": "CircuLux asymmetrisch",
+          "naam": "CircuLux, asymmetrisch",
           "isE27": false,
           "ltBeschrijving": "",
           "kleuren": [
@@ -1354,7 +1254,7 @@
         },
         {
           "nummer": "71",
-          "naam": "NU-LED symmetrisch",
+          "naam": "NU-LED met reflector, symmetrische spiegel",
           "isE27": false,
           "ltBeschrijving": "",
           "kleuren": [
@@ -1386,7 +1286,7 @@
         },
         {
           "nummer": "72",
-          "naam": "NU-LED asymmetrisch",
+          "naam": "NU-LED met reflector, asymmetrische spiegel",
           "isE27": false,
           "ltBeschrijving": "",
           "kleuren": [
@@ -1418,7 +1318,7 @@
         },
         {
           "nummer": "73",
-          "naam": "NU-LED met tube, symmetrisch",
+          "naam": "NU-LED met tube, symmetrische spiegel",
           "isE27": false,
           "ltBeschrijving": "",
           "kleuren": [
@@ -1450,7 +1350,7 @@
         },
         {
           "nummer": "74",
-          "naam": "NU-LED met tube, asymmetrisch",
+          "naam": "NU-LED met tube, asymmetrische spiegel",
           "isE27": false,
           "ltBeschrijving": "",
           "kleuren": [
@@ -1482,67 +1382,17 @@
         },
         {
           "nummer": "75",
-          "naam": "NU-LED RGBW symmetrisch",
+          "naam": "NU-LED RGBW, symmetrische spiegel",
           "isE27": false,
           "ltBeschrijving": "",
-          "kleuren": [
-            {
-              "naam": "2000K",
-              "nummer": "20"
-            },
-            {
-              "naam": "2200K",
-              "nummer": "22"
-            },
-            {
-              "naam": "2500K",
-              "nummer": "25"
-            },
-            {
-              "naam": "2700K",
-              "nummer": "27"
-            },
-            {
-              "naam": "3000K",
-              "nummer": "30"
-            },
-            {
-              "naam": "4000K",
-              "nummer": "40"
-            }
-          ]
+          "kleuren": []
         },
         {
           "nummer": "76",
-          "naam": "NU-LED RGBW asymmetrisch",
+          "naam": "NU-LED RGBW, asymmetrische spiegel",
           "isE27": false,
           "ltBeschrijving": "",
-          "kleuren": [
-            {
-              "naam": "2000K",
-              "nummer": "20"
-            },
-            {
-              "naam": "2200K",
-              "nummer": "22"
-            },
-            {
-              "naam": "2500K",
-              "nummer": "25"
-            },
-            {
-              "naam": "2700K",
-              "nummer": "27"
-            },
-            {
-              "naam": "3000K",
-              "nummer": "30"
-            },
-            {
-              "naam": "4000K",
-              "nummer": "40"
-            }
-          ]
+          "kleuren": []
         },
         {
           "nummer": "51",
@@ -1631,7 +1481,7 @@
         },
         {
           "nummer": "21",
-          "naam": "ND-LED symmetrisch",
+          "naam": "ND-LED, symmetrisch",
           "isE27": false,
           "ltBeschrijving": "",
           "kleuren": [
@@ -1663,7 +1513,7 @@
         },
         {
           "nummer": "22",
-          "naam": "ND-LED asymmetrisch",
+          "naam": "ND-LED, asymmetrisch",
           "isE27": false,
           "ltBeschrijving": "",
           "kleuren": [
@@ -1695,7 +1545,7 @@
         },
         {
           "nummer": "41",
-          "naam": "FastFlex I",
+          "naam": "FastFlex I, asymmetrisch",
           "isE27": false,
           "ltBeschrijving": "",
           "kleuren": [
@@ -1727,7 +1577,7 @@
         },
         {
           "nummer": "42",
-          "naam": "FastFlex II",
+          "naam": "FastFlex II, asymmetrisch",
           "isE27": false,
           "ltBeschrijving": "",
           "kleuren": [
@@ -1759,7 +1609,7 @@
         },
         {
           "nummer": "43",
-          "naam": "FastFlex III",
+          "naam": "FastFlex III, asymmetrisch",
           "isE27": false,
           "ltBeschrijving": "",
           "kleuren": [
@@ -1791,7 +1641,7 @@
         },
         {
           "nummer": "44",
-          "naam": "FastFlex IV",
+          "naam": "FastFlex IV, asymmetrisch",
           "isE27": false,
           "ltBeschrijving": "",
           "kleuren": [
@@ -1823,7 +1673,7 @@
         },
         {
           "nummer": "45",
-          "naam": "FastFlex V",
+          "naam": "FastFlex V, symmetrisch",
           "isE27": false,
           "ltBeschrijving": "",
           "kleuren": [
@@ -1855,7 +1705,7 @@
         },
         {
           "nummer": "31",
-          "naam": "CircuLux symmetrisch",
+          "naam": "CircuLux, symmetrisch",
           "isE27": false,
           "ltBeschrijving": "",
           "kleuren": [
@@ -1887,7 +1737,7 @@
         },
         {
           "nummer": "32",
-          "naam": "CircuLux asymmetrisch",
+          "naam": "CircuLux, asymmetrisch",
           "isE27": false,
           "ltBeschrijving": "",
           "kleuren": [
@@ -1919,7 +1769,7 @@
         },
         {
           "nummer": "71",
-          "naam": "NU-LED symmetrisch",
+          "naam": "NU-LED met reflector, symmetrische spiegel",
           "isE27": false,
           "ltBeschrijving": "",
           "kleuren": [
@@ -1951,7 +1801,7 @@
         },
         {
           "nummer": "72",
-          "naam": "NU-LED asymmetrisch",
+          "naam": "NU-LED met reflector, asymmetrische spiegel",
           "isE27": false,
           "ltBeschrijving": "",
           "kleuren": [
@@ -1983,7 +1833,7 @@
         },
         {
           "nummer": "73",
-          "naam": "NU-LED met tube, symmetrisch",
+          "naam": "NU-LED met tube, symmetrische spiegel",
           "isE27": false,
           "ltBeschrijving": "",
           "kleuren": [
@@ -2015,7 +1865,7 @@
         },
         {
           "nummer": "74",
-          "naam": "NU-LED met tube, asymmetrisch",
+          "naam": "NU-LED met tube, asymmetrische spiegel",
           "isE27": false,
           "ltBeschrijving": "",
           "kleuren": [
@@ -2047,67 +1897,17 @@
         },
         {
           "nummer": "75",
-          "naam": "NU-LED RGBW symmetrisch",
+          "naam": "NU-LED RGBW, symmetrische spiegel",
           "isE27": false,
           "ltBeschrijving": "",
-          "kleuren": [
-            {
-              "naam": "2000K",
-              "nummer": "20"
-            },
-            {
-              "naam": "2200K",
-              "nummer": "22"
-            },
-            {
-              "naam": "2500K",
-              "nummer": "25"
-            },
-            {
-              "naam": "2700K",
-              "nummer": "27"
-            },
-            {
-              "naam": "3000K",
-              "nummer": "30"
-            },
-            {
-              "naam": "4000K",
-              "nummer": "40"
-            }
-          ]
+          "kleuren": []
         },
         {
           "nummer": "76",
-          "naam": "NU-LED RGBW asymmetrisch",
+          "naam": "NU-LED RGBW, asymmetrische spiegel",
           "isE27": false,
           "ltBeschrijving": "",
-          "kleuren": [
-            {
-              "naam": "2000K",
-              "nummer": "20"
-            },
-            {
-              "naam": "2200K",
-              "nummer": "22"
-            },
-            {
-              "naam": "2500K",
-              "nummer": "25"
-            },
-            {
-              "naam": "2700K",
-              "nummer": "27"
-            },
-            {
-              "naam": "3000K",
-              "nummer": "30"
-            },
-            {
-              "naam": "4000K",
-              "nummer": "40"
-            }
-          ]
+          "kleuren": []
         },
         {
           "nummer": "51",
@@ -2204,7 +2004,7 @@
         },
         {
           "nummer": "41",
-          "naam": "FastFlex I",
+          "naam": "FastFlex I, asymmetrisch",
           "isE27": false,
           "ltBeschrijving": "",
           "kleuren": [
@@ -2236,7 +2036,7 @@
         },
         {
           "nummer": "42",
-          "naam": "FastFlex II",
+          "naam": "FastFlex II, asymmetrisch",
           "isE27": false,
           "ltBeschrijving": "",
           "kleuren": [
@@ -2268,7 +2068,7 @@
         },
         {
           "nummer": "43",
-          "naam": "FastFlex III",
+          "naam": "FastFlex III, asymmetrisch",
           "isE27": false,
           "ltBeschrijving": "",
           "kleuren": [
@@ -2300,7 +2100,7 @@
         },
         {
           "nummer": "44",
-          "naam": "FastFlex IV",
+          "naam": "FastFlex IV, asymmetrisch",
           "isE27": false,
           "ltBeschrijving": "",
           "kleuren": [
@@ -2332,7 +2132,7 @@
         },
         {
           "nummer": "45",
-          "naam": "FastFlex V",
+          "naam": "FastFlex V, symmetrisch",
           "isE27": false,
           "ltBeschrijving": "",
           "kleuren": [
@@ -2364,7 +2164,7 @@
         },
         {
           "nummer": "31",
-          "naam": "CircuLux symmetrisch",
+          "naam": "CircuLux, symmetrisch",
           "isE27": false,
           "ltBeschrijving": "",
           "kleuren": [
@@ -2396,7 +2196,7 @@
         },
         {
           "nummer": "32",
-          "naam": "CircuLux asymmetrisch",
+          "naam": "CircuLux, asymmetrisch",
           "isE27": false,
           "ltBeschrijving": "",
           "kleuren": [
@@ -2428,7 +2228,7 @@
         },
         {
           "nummer": "71",
-          "naam": "NU-LED symmetrisch",
+          "naam": "NU-LED met reflector, symmetrische spiegel",
           "isE27": false,
           "ltBeschrijving": "",
           "kleuren": [
@@ -2460,7 +2260,7 @@
         },
         {
           "nummer": "72",
-          "naam": "NU-LED asymmetrisch",
+          "naam": "NU-LED met reflector, asymmetrische spiegel",
           "isE27": false,
           "ltBeschrijving": "",
           "kleuren": [
@@ -2492,7 +2292,7 @@
         },
         {
           "nummer": "73",
-          "naam": "NU-LED met tube, symmetrisch",
+          "naam": "NU-LED met tube, symmetrische spiegel",
           "isE27": false,
           "ltBeschrijving": "",
           "kleuren": [
@@ -2524,7 +2324,7 @@
         },
         {
           "nummer": "74",
-          "naam": "NU-LED met tube, asymmetrisch",
+          "naam": "NU-LED met tube, asymmetrische spiegel",
           "isE27": false,
           "ltBeschrijving": "",
           "kleuren": [
@@ -2556,67 +2356,17 @@
         },
         {
           "nummer": "75",
-          "naam": "NU-LED RGBW symmetrisch",
+          "naam": "NU-LED RGBW, symmetrische spiegel",
           "isE27": false,
           "ltBeschrijving": "",
-          "kleuren": [
-            {
-              "naam": "2000K",
-              "nummer": "20"
-            },
-            {
-              "naam": "2200K",
-              "nummer": "22"
-            },
-            {
-              "naam": "2500K",
-              "nummer": "25"
-            },
-            {
-              "naam": "2700K",
-              "nummer": "27"
-            },
-            {
-              "naam": "3000K",
-              "nummer": "30"
-            },
-            {
-              "naam": "4000K",
-              "nummer": "40"
-            }
-          ]
+          "kleuren": []
         },
         {
           "nummer": "76",
-          "naam": "NU-LED RGBW asymmetrisch",
+          "naam": "NU-LED RGBW, asymmetrische spiegel",
           "isE27": false,
           "ltBeschrijving": "",
-          "kleuren": [
-            {
-              "naam": "2000K",
-              "nummer": "20"
-            },
-            {
-              "naam": "2200K",
-              "nummer": "22"
-            },
-            {
-              "naam": "2500K",
-              "nummer": "25"
-            },
-            {
-              "naam": "2700K",
-              "nummer": "27"
-            },
-            {
-              "naam": "3000K",
-              "nummer": "30"
-            },
-            {
-              "naam": "4000K",
-              "nummer": "40"
-            }
-          ]
+          "kleuren": []
         }
       ]
     },
@@ -2662,7 +2412,7 @@
         },
         {
           "nummer": "41",
-          "naam": "FastFlex I",
+          "naam": "FastFlex I, asymmetrisch",
           "isE27": false,
           "ltBeschrijving": "",
           "kleuren": [
@@ -2694,7 +2444,7 @@
         },
         {
           "nummer": "42",
-          "naam": "FastFlex II",
+          "naam": "FastFlex II, asymmetrisch",
           "isE27": false,
           "ltBeschrijving": "",
           "kleuren": [
@@ -2726,7 +2476,7 @@
         },
         {
           "nummer": "43",
-          "naam": "FastFlex III",
+          "naam": "FastFlex III, asymmetrisch",
           "isE27": false,
           "ltBeschrijving": "",
           "kleuren": [
@@ -2758,7 +2508,7 @@
         },
         {
           "nummer": "44",
-          "naam": "FastFlex IV",
+          "naam": "FastFlex IV, asymmetrisch",
           "isE27": false,
           "ltBeschrijving": "",
           "kleuren": [
@@ -2790,7 +2540,7 @@
         },
         {
           "nummer": "45",
-          "naam": "FastFlex V",
+          "naam": "FastFlex V, symmetrisch",
           "isE27": false,
           "ltBeschrijving": "",
           "kleuren": [
@@ -2822,7 +2572,7 @@
         },
         {
           "nummer": "31",
-          "naam": "CircuLux symmetrisch",
+          "naam": "CircuLux, symmetrisch",
           "isE27": false,
           "ltBeschrijving": "",
           "kleuren": [
@@ -2854,7 +2604,7 @@
         },
         {
           "nummer": "32",
-          "naam": "CircuLux asymmetrisch",
+          "naam": "CircuLux, asymmetrisch",
           "isE27": false,
           "ltBeschrijving": "",
           "kleuren": [
@@ -2886,7 +2636,7 @@
         },
         {
           "nummer": "71",
-          "naam": "NU-LED symmetrisch",
+          "naam": "NU-LED met reflector, symmetrische spiegel",
           "isE27": false,
           "ltBeschrijving": "",
           "kleuren": [
@@ -2918,7 +2668,7 @@
         },
         {
           "nummer": "72",
-          "naam": "NU-LED asymmetrisch",
+          "naam": "NU-LED met reflector, asymmetrische spiegel",
           "isE27": false,
           "ltBeschrijving": "",
           "kleuren": [
@@ -2950,7 +2700,7 @@
         },
         {
           "nummer": "73",
-          "naam": "NU-LED met tube, symmetrisch",
+          "naam": "NU-LED met tube, symmetrische spiegel",
           "isE27": false,
           "ltBeschrijving": "",
           "kleuren": [
@@ -2982,7 +2732,7 @@
         },
         {
           "nummer": "74",
-          "naam": "NU-LED met tube, asymmetrisch",
+          "naam": "NU-LED met tube, asymmetrische spiegel",
           "isE27": false,
           "ltBeschrijving": "",
           "kleuren": [
@@ -3014,71 +2764,21 @@
         },
         {
           "nummer": "75",
-          "naam": "NU-LED RGBW symmetrisch",
+          "naam": "NU-LED RGBW, symmetrische spiegel",
           "isE27": false,
           "ltBeschrijving": "",
-          "kleuren": [
-            {
-              "naam": "2000K",
-              "nummer": "20"
-            },
-            {
-              "naam": "2200K",
-              "nummer": "22"
-            },
-            {
-              "naam": "2500K",
-              "nummer": "25"
-            },
-            {
-              "naam": "2700K",
-              "nummer": "27"
-            },
-            {
-              "naam": "3000K",
-              "nummer": "30"
-            },
-            {
-              "naam": "4000K",
-              "nummer": "40"
-            }
-          ]
+          "kleuren": []
         },
         {
           "nummer": "76",
-          "naam": "NU-LED RGBW asymmetrisch",
+          "naam": "NU-LED RGBW, asymmetrische spiegel",
           "isE27": false,
           "ltBeschrijving": "",
-          "kleuren": [
-            {
-              "naam": "2000K",
-              "nummer": "20"
-            },
-            {
-              "naam": "2200K",
-              "nummer": "22"
-            },
-            {
-              "naam": "2500K",
-              "nummer": "25"
-            },
-            {
-              "naam": "2700K",
-              "nummer": "27"
-            },
-            {
-              "naam": "3000K",
-              "nummer": "30"
-            },
-            {
-              "naam": "4000K",
-              "nummer": "40"
-            }
-          ]
+          "kleuren": []
         },
         {
           "nummer": "21",
-          "naam": "ND-LED symmetrisch",
+          "naam": "ND-LED, symmetrisch",
           "isE27": false,
           "ltBeschrijving": "",
           "kleuren": [
@@ -3110,7 +2810,7 @@
         },
         {
           "nummer": "22",
-          "naam": "ND-LED asymmetrisch",
+          "naam": "ND-LED, asymmetrisch",
           "isE27": false,
           "ltBeschrijving": "",
           "kleuren": [
@@ -3151,7 +2851,7 @@
       "lichttechnieken": [
         {
           "nummer": "31",
-          "naam": "CircuLux symmetrisch",
+          "naam": "CircuLux, symmetrisch",
           "isE27": false,
           "ltBeschrijving": "",
           "kleuren": [
@@ -3183,7 +2883,7 @@
         },
         {
           "nummer": "32",
-          "naam": "CircuLux asymmetrisch",
+          "naam": "CircuLux, asymmetrisch",
           "isE27": false,
           "ltBeschrijving": "",
           "kleuren": [
@@ -3215,7 +2915,7 @@
         },
         {
           "nummer": "71",
-          "naam": "NU-LED symmetrisch",
+          "naam": "NU-LED met reflector, symmetrische spiegel",
           "isE27": false,
           "ltBeschrijving": "",
           "kleuren": [
@@ -3247,7 +2947,7 @@
         },
         {
           "nummer": "72",
-          "naam": "NU-LED asymmetrisch",
+          "naam": "NU-LED met reflector, asymmetrische spiegel",
           "isE27": false,
           "ltBeschrijving": "",
           "kleuren": [
@@ -3279,7 +2979,7 @@
         },
         {
           "nummer": "73",
-          "naam": "NU-LED met tube, symmetrisch",
+          "naam": "NU-LED met tube, symmetrische spiegel",
           "isE27": false,
           "ltBeschrijving": "",
           "kleuren": [
@@ -3311,7 +3011,7 @@
         },
         {
           "nummer": "74",
-          "naam": "NU-LED met tube, asymmetrisch",
+          "naam": "NU-LED met tube, asymmetrische spiegel",
           "isE27": false,
           "ltBeschrijving": "",
           "kleuren": [
@@ -3343,67 +3043,17 @@
         },
         {
           "nummer": "75",
-          "naam": "NU-LED RGBW symmetrisch",
+          "naam": "NU-LED RGBW, symmetrische spiegel",
           "isE27": false,
           "ltBeschrijving": "",
-          "kleuren": [
-            {
-              "naam": "2000K",
-              "nummer": "20"
-            },
-            {
-              "naam": "2200K",
-              "nummer": "22"
-            },
-            {
-              "naam": "2500K",
-              "nummer": "25"
-            },
-            {
-              "naam": "2700K",
-              "nummer": "27"
-            },
-            {
-              "naam": "3000K",
-              "nummer": "30"
-            },
-            {
-              "naam": "4000K",
-              "nummer": "40"
-            }
-          ]
+          "kleuren": []
         },
         {
           "nummer": "76",
-          "naam": "NU-LED RGBW asymmetrisch",
+          "naam": "NU-LED RGBW, asymmetrische spiegel",
           "isE27": false,
           "ltBeschrijving": "",
-          "kleuren": [
-            {
-              "naam": "2000K",
-              "nummer": "20"
-            },
-            {
-              "naam": "2200K",
-              "nummer": "22"
-            },
-            {
-              "naam": "2500K",
-              "nummer": "25"
-            },
-            {
-              "naam": "2700K",
-              "nummer": "27"
-            },
-            {
-              "naam": "3000K",
-              "nummer": "30"
-            },
-            {
-              "naam": "4000K",
-              "nummer": "40"
-            }
-          ]
+          "kleuren": []
         }
       ]
     },
@@ -3428,7 +3078,7 @@
         },
         {
           "nummer": "21",
-          "naam": "ND-LED symmetrisch",
+          "naam": "ND-LED, symmetrisch",
           "isE27": false,
           "ltBeschrijving": "",
           "kleuren": [
@@ -3460,7 +3110,7 @@
         },
         {
           "nummer": "22",
-          "naam": "ND-LED asymmetrisch",
+          "naam": "ND-LED, asymmetrisch",
           "isE27": false,
           "ltBeschrijving": "",
           "kleuren": [
@@ -3492,7 +3142,7 @@
         },
         {
           "nummer": "41",
-          "naam": "FastFlex I",
+          "naam": "FastFlex I, asymmetrisch",
           "isE27": false,
           "ltBeschrijving": "",
           "kleuren": [
@@ -3524,7 +3174,7 @@
         },
         {
           "nummer": "42",
-          "naam": "FastFlex II",
+          "naam": "FastFlex II, asymmetrisch",
           "isE27": false,
           "ltBeschrijving": "",
           "kleuren": [
@@ -3556,7 +3206,7 @@
         },
         {
           "nummer": "43",
-          "naam": "FastFlex III",
+          "naam": "FastFlex III, asymmetrisch",
           "isE27": false,
           "ltBeschrijving": "",
           "kleuren": [
@@ -3588,7 +3238,7 @@
         },
         {
           "nummer": "44",
-          "naam": "FastFlex IV",
+          "naam": "FastFlex IV, asymmetrisch",
           "isE27": false,
           "ltBeschrijving": "",
           "kleuren": [
@@ -3620,7 +3270,7 @@
         },
         {
           "nummer": "45",
-          "naam": "FastFlex V",
+          "naam": "FastFlex V, symmetrisch",
           "isE27": false,
           "ltBeschrijving": "",
           "kleuren": [
@@ -3652,7 +3302,7 @@
         },
         {
           "nummer": "31",
-          "naam": "CircuLux symmetrisch",
+          "naam": "CircuLux, symmetrisch",
           "isE27": false,
           "ltBeschrijving": "",
           "kleuren": [
@@ -3684,7 +3334,7 @@
         },
         {
           "nummer": "32",
-          "naam": "CircuLux asymmetrisch",
+          "naam": "CircuLux, asymmetrisch",
           "isE27": false,
           "ltBeschrijving": "",
           "kleuren": [
@@ -3716,7 +3366,7 @@
         },
         {
           "nummer": "71",
-          "naam": "NU-LED symmetrisch",
+          "naam": "NU-LED met reflector, symmetrische spiegel",
           "isE27": false,
           "ltBeschrijving": "",
           "kleuren": [
@@ -3748,7 +3398,7 @@
         },
         {
           "nummer": "72",
-          "naam": "NU-LED asymmetrisch",
+          "naam": "NU-LED met reflector, asymmetrische spiegel",
           "isE27": false,
           "ltBeschrijving": "",
           "kleuren": [
@@ -3780,7 +3430,7 @@
         },
         {
           "nummer": "73",
-          "naam": "NU-LED met tube, symmetrisch",
+          "naam": "NU-LED met tube, symmetrische spiegel",
           "isE27": false,
           "ltBeschrijving": "",
           "kleuren": [
@@ -3812,7 +3462,7 @@
         },
         {
           "nummer": "74",
-          "naam": "NU-LED met tube, asymmetrisch",
+          "naam": "NU-LED met tube, asymmetrische spiegel",
           "isE27": false,
           "ltBeschrijving": "",
           "kleuren": [
@@ -3844,67 +3494,17 @@
         },
         {
           "nummer": "75",
-          "naam": "NU-LED RGBW symmetrisch",
+          "naam": "NU-LED RGBW, symmetrische spiegel",
           "isE27": false,
           "ltBeschrijving": "",
-          "kleuren": [
-            {
-              "naam": "2000K",
-              "nummer": "20"
-            },
-            {
-              "naam": "2200K",
-              "nummer": "22"
-            },
-            {
-              "naam": "2500K",
-              "nummer": "25"
-            },
-            {
-              "naam": "2700K",
-              "nummer": "27"
-            },
-            {
-              "naam": "3000K",
-              "nummer": "30"
-            },
-            {
-              "naam": "4000K",
-              "nummer": "40"
-            }
-          ]
+          "kleuren": []
         },
         {
           "nummer": "76",
-          "naam": "NU-LED RGBW asymmetrisch",
+          "naam": "NU-LED RGBW, asymmetrische spiegel",
           "isE27": false,
           "ltBeschrijving": "",
-          "kleuren": [
-            {
-              "naam": "2000K",
-              "nummer": "20"
-            },
-            {
-              "naam": "2200K",
-              "nummer": "22"
-            },
-            {
-              "naam": "2500K",
-              "nummer": "25"
-            },
-            {
-              "naam": "2700K",
-              "nummer": "27"
-            },
-            {
-              "naam": "3000K",
-              "nummer": "30"
-            },
-            {
-              "naam": "4000K",
-              "nummer": "40"
-            }
-          ]
+          "kleuren": []
         },
         {
           "nummer": "51",
@@ -3993,7 +3593,7 @@
         },
         {
           "nummer": "21",
-          "naam": "ND-LED symmetrisch",
+          "naam": "ND-LED, symmetrisch",
           "isE27": false,
           "ltBeschrijving": "",
           "kleuren": [
@@ -4025,7 +3625,7 @@
         },
         {
           "nummer": "22",
-          "naam": "ND-LED asymmetrisch",
+          "naam": "ND-LED, asymmetrisch",
           "isE27": false,
           "ltBeschrijving": "",
           "kleuren": [
@@ -4057,7 +3657,7 @@
         },
         {
           "nummer": "41",
-          "naam": "FastFlex I",
+          "naam": "FastFlex I, asymmetrisch",
           "isE27": false,
           "ltBeschrijving": "",
           "kleuren": [
@@ -4089,7 +3689,7 @@
         },
         {
           "nummer": "42",
-          "naam": "FastFlex II",
+          "naam": "FastFlex II, asymmetrisch",
           "isE27": false,
           "ltBeschrijving": "",
           "kleuren": [
@@ -4121,7 +3721,7 @@
         },
         {
           "nummer": "43",
-          "naam": "FastFlex III",
+          "naam": "FastFlex III, asymmetrisch",
           "isE27": false,
           "ltBeschrijving": "",
           "kleuren": [
@@ -4153,7 +3753,7 @@
         },
         {
           "nummer": "44",
-          "naam": "FastFlex IV",
+          "naam": "FastFlex IV, asymmetrisch",
           "isE27": false,
           "ltBeschrijving": "",
           "kleuren": [
@@ -4185,7 +3785,7 @@
         },
         {
           "nummer": "45",
-          "naam": "FastFlex V",
+          "naam": "FastFlex V, symmetrisch",
           "isE27": false,
           "ltBeschrijving": "",
           "kleuren": [
@@ -4217,7 +3817,7 @@
         },
         {
           "nummer": "31",
-          "naam": "CircuLux symmetrisch",
+          "naam": "CircuLux, symmetrisch",
           "isE27": false,
           "ltBeschrijving": "",
           "kleuren": [
@@ -4249,7 +3849,7 @@
         },
         {
           "nummer": "32",
-          "naam": "CircuLux asymmetrisch",
+          "naam": "CircuLux, asymmetrisch",
           "isE27": false,
           "ltBeschrijving": "",
           "kleuren": [
@@ -4281,7 +3881,7 @@
         },
         {
           "nummer": "71",
-          "naam": "NU-LED symmetrisch",
+          "naam": "NU-LED met reflector, symmetrische spiegel",
           "isE27": false,
           "ltBeschrijving": "",
           "kleuren": [
@@ -4313,7 +3913,7 @@
         },
         {
           "nummer": "72",
-          "naam": "NU-LED asymmetrisch",
+          "naam": "NU-LED met reflector, asymmetrische spiegel",
           "isE27": false,
           "ltBeschrijving": "",
           "kleuren": [
@@ -4345,7 +3945,7 @@
         },
         {
           "nummer": "73",
-          "naam": "NU-LED met tube, symmetrisch",
+          "naam": "NU-LED met tube, symmetrische spiegel",
           "isE27": false,
           "ltBeschrijving": "",
           "kleuren": [
@@ -4377,7 +3977,7 @@
         },
         {
           "nummer": "74",
-          "naam": "NU-LED met tube, asymmetrisch",
+          "naam": "NU-LED met tube, asymmetrische spiegel",
           "isE27": false,
           "ltBeschrijving": "",
           "kleuren": [
@@ -4409,67 +4009,17 @@
         },
         {
           "nummer": "75",
-          "naam": "NU-LED RGBW symmetrisch",
+          "naam": "NU-LED RGBW, symmetrische spiegel",
           "isE27": false,
           "ltBeschrijving": "",
-          "kleuren": [
-            {
-              "naam": "2000K",
-              "nummer": "20"
-            },
-            {
-              "naam": "2200K",
-              "nummer": "22"
-            },
-            {
-              "naam": "2500K",
-              "nummer": "25"
-            },
-            {
-              "naam": "2700K",
-              "nummer": "27"
-            },
-            {
-              "naam": "3000K",
-              "nummer": "30"
-            },
-            {
-              "naam": "4000K",
-              "nummer": "40"
-            }
-          ]
+          "kleuren": []
         },
         {
           "nummer": "76",
-          "naam": "NU-LED RGBW asymmetrisch",
+          "naam": "NU-LED RGBW, asymmetrische spiegel",
           "isE27": false,
           "ltBeschrijving": "",
-          "kleuren": [
-            {
-              "naam": "2000K",
-              "nummer": "20"
-            },
-            {
-              "naam": "2200K",
-              "nummer": "22"
-            },
-            {
-              "naam": "2500K",
-              "nummer": "25"
-            },
-            {
-              "naam": "2700K",
-              "nummer": "27"
-            },
-            {
-              "naam": "3000K",
-              "nummer": "30"
-            },
-            {
-              "naam": "4000K",
-              "nummer": "40"
-            }
-          ]
+          "kleuren": []
         },
         {
           "nummer": "51",
@@ -4621,7 +4171,7 @@
         },
         {
           "nummer": "31",
-          "naam": "CircuLux symmetrisch",
+          "naam": "CircuLux, symmetrisch",
           "isE27": false,
           "ltBeschrijving": "",
           "kleuren": [
@@ -4653,7 +4203,7 @@
         },
         {
           "nummer": "32",
-          "naam": "CircuLux asymmetrisch",
+          "naam": "CircuLux, asymmetrisch",
           "isE27": false,
           "ltBeschrijving": "",
           "kleuren": [
@@ -4685,7 +4235,7 @@
         },
         {
           "nummer": "41",
-          "naam": "FastFlex I",
+          "naam": "FastFlex I, asymmetrisch",
           "isE27": false,
           "ltBeschrijving": "",
           "kleuren": [
@@ -4717,7 +4267,7 @@
         },
         {
           "nummer": "42",
-          "naam": "FastFlex II",
+          "naam": "FastFlex II, asymmetrisch",
           "isE27": false,
           "ltBeschrijving": "",
           "kleuren": [
@@ -4749,7 +4299,7 @@
         },
         {
           "nummer": "43",
-          "naam": "FastFlex III",
+          "naam": "FastFlex III, asymmetrisch",
           "isE27": false,
           "ltBeschrijving": "",
           "kleuren": [
@@ -4781,7 +4331,7 @@
         },
         {
           "nummer": "44",
-          "naam": "FastFlex IV",
+          "naam": "FastFlex IV, asymmetrisch",
           "isE27": false,
           "ltBeschrijving": "",
           "kleuren": [
@@ -4813,7 +4363,7 @@
         },
         {
           "nummer": "45",
-          "naam": "FastFlex V",
+          "naam": "FastFlex V, symmetrisch",
           "isE27": false,
           "ltBeschrijving": "",
           "kleuren": [
@@ -4867,7 +4417,7 @@
       ]
     },
     {
-      "naam": "Haagse Kap",
+      "naam": "Haagse Kap Basic",
       "artikelnummer": "11.29.005",
       "beschrijving": "Uitvoering Basic, ambachtelijk vervaardigd van koper, met bronzen onderstel, vierkante snuiver met bronzen vlamknop en heldere, slagvaste beglazing.",
       "opzetmaat": "65",
@@ -4887,7 +4437,7 @@
         },
         {
           "nummer": "21",
-          "naam": "ND-LED symmetrisch",
+          "naam": "ND-LED, symmetrisch",
           "isE27": false,
           "ltBeschrijving": "",
           "kleuren": [
@@ -4919,7 +4469,7 @@
         },
         {
           "nummer": "22",
-          "naam": "ND-LED asymmetrisch",
+          "naam": "ND-LED, asymmetrisch",
           "isE27": false,
           "ltBeschrijving": "",
           "kleuren": [
@@ -4951,7 +4501,7 @@
         },
         {
           "nummer": "41",
-          "naam": "FastFlex I",
+          "naam": "FastFlex I, asymmetrisch",
           "isE27": false,
           "ltBeschrijving": "",
           "kleuren": [
@@ -4983,7 +4533,7 @@
         },
         {
           "nummer": "42",
-          "naam": "FastFlex II",
+          "naam": "FastFlex II, asymmetrisch",
           "isE27": false,
           "ltBeschrijving": "",
           "kleuren": [
@@ -5015,7 +4565,7 @@
         },
         {
           "nummer": "43",
-          "naam": "FastFlex III",
+          "naam": "FastFlex III, asymmetrisch",
           "isE27": false,
           "ltBeschrijving": "",
           "kleuren": [
@@ -5047,7 +4597,7 @@
         },
         {
           "nummer": "44",
-          "naam": "FastFlex IV",
+          "naam": "FastFlex IV, asymmetrisch",
           "isE27": false,
           "ltBeschrijving": "",
           "kleuren": [
@@ -5079,7 +4629,7 @@
         },
         {
           "nummer": "45",
-          "naam": "FastFlex V",
+          "naam": "FastFlex V, symmetrisch",
           "isE27": false,
           "ltBeschrijving": "",
           "kleuren": [
@@ -5111,7 +4661,7 @@
         },
         {
           "nummer": "31",
-          "naam": "CircuLux symmetrisch",
+          "naam": "CircuLux, symmetrisch",
           "isE27": false,
           "ltBeschrijving": "",
           "kleuren": [
@@ -5143,7 +4693,7 @@
         },
         {
           "nummer": "32",
-          "naam": "CircuLux asymmetrisch",
+          "naam": "CircuLux, asymmetrisch",
           "isE27": false,
           "ltBeschrijving": "",
           "kleuren": [
@@ -5175,7 +4725,7 @@
         },
         {
           "nummer": "71",
-          "naam": "NU-LED symmetrisch",
+          "naam": "NU-LED met reflector, symmetrische spiegel",
           "isE27": false,
           "ltBeschrijving": "",
           "kleuren": [
@@ -5207,7 +4757,7 @@
         },
         {
           "nummer": "72",
-          "naam": "NU-LED asymmetrisch",
+          "naam": "NU-LED met reflector, asymmetrische spiegel",
           "isE27": false,
           "ltBeschrijving": "",
           "kleuren": [
@@ -5239,7 +4789,7 @@
         },
         {
           "nummer": "73",
-          "naam": "NU-LED met tube, symmetrisch",
+          "naam": "NU-LED met tube, symmetrische spiegel",
           "isE27": false,
           "ltBeschrijving": "",
           "kleuren": [
@@ -5271,7 +4821,7 @@
         },
         {
           "nummer": "74",
-          "naam": "NU-LED met tube, asymmetrisch",
+          "naam": "NU-LED met tube, asymmetrische spiegel",
           "isE27": false,
           "ltBeschrijving": "",
           "kleuren": [
@@ -5303,67 +4853,17 @@
         },
         {
           "nummer": "75",
-          "naam": "NU-LED RGBW symmetrisch",
+          "naam": "NU-LED RGBW, symmetrische spiegel",
           "isE27": false,
           "ltBeschrijving": "",
-          "kleuren": [
-            {
-              "naam": "2000K",
-              "nummer": "20"
-            },
-            {
-              "naam": "2200K",
-              "nummer": "22"
-            },
-            {
-              "naam": "2500K",
-              "nummer": "25"
-            },
-            {
-              "naam": "2700K",
-              "nummer": "27"
-            },
-            {
-              "naam": "3000K",
-              "nummer": "30"
-            },
-            {
-              "naam": "4000K",
-              "nummer": "40"
-            }
-          ]
+          "kleuren": []
         },
         {
           "nummer": "76",
-          "naam": "NU-LED RGBW asymmetrisch",
+          "naam": "NU-LED RGBW, asymmetrische spiegel",
           "isE27": false,
           "ltBeschrijving": "",
-          "kleuren": [
-            {
-              "naam": "2000K",
-              "nummer": "20"
-            },
-            {
-              "naam": "2200K",
-              "nummer": "22"
-            },
-            {
-              "naam": "2500K",
-              "nummer": "25"
-            },
-            {
-              "naam": "2700K",
-              "nummer": "27"
-            },
-            {
-              "naam": "3000K",
-              "nummer": "30"
-            },
-            {
-              "naam": "4000K",
-              "nummer": "40"
-            }
-          ]
+          "kleuren": []
         },
         {
           "nummer": "51",
@@ -5432,7 +4932,7 @@
       ]
     },
     {
-      "naam": "Haagse Kap",
+      "naam": "Haagse Kap Elegance",
       "artikelnummer": "11.29.002",
       "beschrijving": "Uitvoering Elegance, ambachtelijk vervaardigd van koper, met bronzen onderstel, vierkante snuiver met bronzen vlamknop en heldere, slagvaste beglazing.",
       "opzetmaat": "65",
@@ -5452,7 +4952,7 @@
         },
         {
           "nummer": "21",
-          "naam": "ND-LED symmetrisch",
+          "naam": "ND-LED, symmetrisch",
           "isE27": false,
           "ltBeschrijving": "",
           "kleuren": [
@@ -5484,7 +4984,7 @@
         },
         {
           "nummer": "22",
-          "naam": "ND-LED asymmetrisch",
+          "naam": "ND-LED, asymmetrisch",
           "isE27": false,
           "ltBeschrijving": "",
           "kleuren": [
@@ -5516,7 +5016,7 @@
         },
         {
           "nummer": "41",
-          "naam": "FastFlex I",
+          "naam": "FastFlex I, asymmetrisch",
           "isE27": false,
           "ltBeschrijving": "",
           "kleuren": [
@@ -5548,7 +5048,7 @@
         },
         {
           "nummer": "42",
-          "naam": "FastFlex II",
+          "naam": "FastFlex II, asymmetrisch",
           "isE27": false,
           "ltBeschrijving": "",
           "kleuren": [
@@ -5580,7 +5080,7 @@
         },
         {
           "nummer": "43",
-          "naam": "FastFlex III",
+          "naam": "FastFlex III, asymmetrisch",
           "isE27": false,
           "ltBeschrijving": "",
           "kleuren": [
@@ -5612,7 +5112,7 @@
         },
         {
           "nummer": "44",
-          "naam": "FastFlex IV",
+          "naam": "FastFlex IV, asymmetrisch",
           "isE27": false,
           "ltBeschrijving": "",
           "kleuren": [
@@ -5644,7 +5144,7 @@
         },
         {
           "nummer": "45",
-          "naam": "FastFlex V",
+          "naam": "FastFlex V, symmetrisch",
           "isE27": false,
           "ltBeschrijving": "",
           "kleuren": [
@@ -5676,7 +5176,7 @@
         },
         {
           "nummer": "31",
-          "naam": "CircuLux symmetrisch",
+          "naam": "CircuLux, symmetrisch",
           "isE27": false,
           "ltBeschrijving": "",
           "kleuren": [
@@ -5708,7 +5208,7 @@
         },
         {
           "nummer": "32",
-          "naam": "CircuLux asymmetrisch",
+          "naam": "CircuLux, asymmetrisch",
           "isE27": false,
           "ltBeschrijving": "",
           "kleuren": [
@@ -5740,7 +5240,7 @@
         },
         {
           "nummer": "71",
-          "naam": "NU-LED symmetrisch",
+          "naam": "NU-LED met reflector, symmetrische spiegel",
           "isE27": false,
           "ltBeschrijving": "",
           "kleuren": [
@@ -5772,7 +5272,7 @@
         },
         {
           "nummer": "72",
-          "naam": "NU-LED asymmetrisch",
+          "naam": "NU-LED met reflector, asymmetrische spiegel",
           "isE27": false,
           "ltBeschrijving": "",
           "kleuren": [
@@ -5804,7 +5304,7 @@
         },
         {
           "nummer": "73",
-          "naam": "NU-LED met tube, symmetrisch",
+          "naam": "NU-LED met tube, symmetrische spiegel",
           "isE27": false,
           "ltBeschrijving": "",
           "kleuren": [
@@ -5836,7 +5336,7 @@
         },
         {
           "nummer": "74",
-          "naam": "NU-LED met tube, asymmetrisch",
+          "naam": "NU-LED met tube, asymmetrische spiegel",
           "isE27": false,
           "ltBeschrijving": "",
           "kleuren": [
@@ -5868,67 +5368,17 @@
         },
         {
           "nummer": "75",
-          "naam": "NU-LED RGBW symmetrisch",
+          "naam": "NU-LED RGBW, symmetrische spiegel",
           "isE27": false,
           "ltBeschrijving": "",
-          "kleuren": [
-            {
-              "naam": "2000K",
-              "nummer": "20"
-            },
-            {
-              "naam": "2200K",
-              "nummer": "22"
-            },
-            {
-              "naam": "2500K",
-              "nummer": "25"
-            },
-            {
-              "naam": "2700K",
-              "nummer": "27"
-            },
-            {
-              "naam": "3000K",
-              "nummer": "30"
-            },
-            {
-              "naam": "4000K",
-              "nummer": "40"
-            }
-          ]
+          "kleuren": []
         },
         {
           "nummer": "76",
-          "naam": "NU-LED RGBW asymmetrisch",
+          "naam": "NU-LED RGBW, asymmetrische spiegel",
           "isE27": false,
           "ltBeschrijving": "",
-          "kleuren": [
-            {
-              "naam": "2000K",
-              "nummer": "20"
-            },
-            {
-              "naam": "2200K",
-              "nummer": "22"
-            },
-            {
-              "naam": "2500K",
-              "nummer": "25"
-            },
-            {
-              "naam": "2700K",
-              "nummer": "27"
-            },
-            {
-              "naam": "3000K",
-              "nummer": "30"
-            },
-            {
-              "naam": "4000K",
-              "nummer": "40"
-            }
-          ]
+          "kleuren": []
         },
         {
           "nummer": "51",
@@ -5997,7 +5447,7 @@
       ]
     },
     {
-      "naam": "Hollandse Kap",
+      "naam": "Hollandse Kap Basic",
       "artikelnummer": "11.31.005",
       "beschrijving": "Uitvoering Basic, ambachtelijk vervaardigd van koper, met bronzen onderstel, ronde snuiver met bronzen kroonknop en heldere, slagvaste beglazing.",
       "opzetmaat": "65",
@@ -6017,7 +5467,7 @@
         },
         {
           "nummer": "21",
-          "naam": "ND-LED symmetrisch",
+          "naam": "ND-LED, symmetrisch",
           "isE27": false,
           "ltBeschrijving": "",
           "kleuren": [
@@ -6049,7 +5499,7 @@
         },
         {
           "nummer": "22",
-          "naam": "ND-LED asymmetrisch",
+          "naam": "ND-LED, asymmetrisch",
           "isE27": false,
           "ltBeschrijving": "",
           "kleuren": [
@@ -6081,7 +5531,7 @@
         },
         {
           "nummer": "41",
-          "naam": "FastFlex I",
+          "naam": "FastFlex I, asymmetrisch",
           "isE27": false,
           "ltBeschrijving": "",
           "kleuren": [
@@ -6113,7 +5563,7 @@
         },
         {
           "nummer": "42",
-          "naam": "FastFlex II",
+          "naam": "FastFlex II, asymmetrisch",
           "isE27": false,
           "ltBeschrijving": "",
           "kleuren": [
@@ -6145,7 +5595,7 @@
         },
         {
           "nummer": "43",
-          "naam": "FastFlex III",
+          "naam": "FastFlex III, asymmetrisch",
           "isE27": false,
           "ltBeschrijving": "",
           "kleuren": [
@@ -6177,7 +5627,7 @@
         },
         {
           "nummer": "44",
-          "naam": "FastFlex IV",
+          "naam": "FastFlex IV, asymmetrisch",
           "isE27": false,
           "ltBeschrijving": "",
           "kleuren": [
@@ -6209,7 +5659,7 @@
         },
         {
           "nummer": "45",
-          "naam": "FastFlex V",
+          "naam": "FastFlex V, symmetrisch",
           "isE27": false,
           "ltBeschrijving": "",
           "kleuren": [
@@ -6241,7 +5691,7 @@
         },
         {
           "nummer": "31",
-          "naam": "CircuLux symmetrisch",
+          "naam": "CircuLux, symmetrisch",
           "isE27": false,
           "ltBeschrijving": "",
           "kleuren": [
@@ -6273,7 +5723,7 @@
         },
         {
           "nummer": "32",
-          "naam": "CircuLux asymmetrisch",
+          "naam": "CircuLux, asymmetrisch",
           "isE27": false,
           "ltBeschrijving": "",
           "kleuren": [
@@ -6305,7 +5755,7 @@
         },
         {
           "nummer": "71",
-          "naam": "NU-LED symmetrisch",
+          "naam": "NU-LED met reflector, symmetrische spiegel",
           "isE27": false,
           "ltBeschrijving": "",
           "kleuren": [
@@ -6337,7 +5787,7 @@
         },
         {
           "nummer": "72",
-          "naam": "NU-LED asymmetrisch",
+          "naam": "NU-LED met reflector, asymmetrische spiegel",
           "isE27": false,
           "ltBeschrijving": "",
           "kleuren": [
@@ -6369,7 +5819,7 @@
         },
         {
           "nummer": "73",
-          "naam": "NU-LED met tube, symmetrisch",
+          "naam": "NU-LED met tube, symmetrische spiegel",
           "isE27": false,
           "ltBeschrijving": "",
           "kleuren": [
@@ -6401,7 +5851,7 @@
         },
         {
           "nummer": "74",
-          "naam": "NU-LED met tube, asymmetrisch",
+          "naam": "NU-LED met tube, asymmetrische spiegel",
           "isE27": false,
           "ltBeschrijving": "",
           "kleuren": [
@@ -6433,67 +5883,17 @@
         },
         {
           "nummer": "75",
-          "naam": "NU-LED RGBW symmetrisch",
+          "naam": "NU-LED RGBW, symmetrische spiegel",
           "isE27": false,
           "ltBeschrijving": "",
-          "kleuren": [
-            {
-              "naam": "2000K",
-              "nummer": "20"
-            },
-            {
-              "naam": "2200K",
-              "nummer": "22"
-            },
-            {
-              "naam": "2500K",
-              "nummer": "25"
-            },
-            {
-              "naam": "2700K",
-              "nummer": "27"
-            },
-            {
-              "naam": "3000K",
-              "nummer": "30"
-            },
-            {
-              "naam": "4000K",
-              "nummer": "40"
-            }
-          ]
+          "kleuren": []
         },
         {
           "nummer": "76",
-          "naam": "NU-LED RGBW asymmetrisch",
+          "naam": "NU-LED RGBW, asymmetrische spiegel",
           "isE27": false,
           "ltBeschrijving": "",
-          "kleuren": [
-            {
-              "naam": "2000K",
-              "nummer": "20"
-            },
-            {
-              "naam": "2200K",
-              "nummer": "22"
-            },
-            {
-              "naam": "2500K",
-              "nummer": "25"
-            },
-            {
-              "naam": "2700K",
-              "nummer": "27"
-            },
-            {
-              "naam": "3000K",
-              "nummer": "30"
-            },
-            {
-              "naam": "4000K",
-              "nummer": "40"
-            }
-          ]
+          "kleuren": []
         },
         {
           "nummer": "51",
@@ -6562,7 +5962,7 @@
       ]
     },
     {
-      "naam": "Hollandse Kap",
+      "naam": "Hollandse Kap Elegance",
       "artikelnummer": "11.31.002",
       "beschrijving": "Uitvoering Elegance, ambachtelijk vervaardigd van koper, met bronzen onderstel, ronde snuiver met bronzen kroonknop en heldere, slagvaste beglazing.",
       "opzetmaat": "65",
@@ -6582,7 +5982,7 @@
         },
         {
           "nummer": "21",
-          "naam": "ND-LED symmetrisch",
+          "naam": "ND-LED, symmetrisch",
           "isE27": false,
           "ltBeschrijving": "",
           "kleuren": [
@@ -6614,7 +6014,7 @@
         },
         {
           "nummer": "22",
-          "naam": "ND-LED asymmetrisch",
+          "naam": "ND-LED, asymmetrisch",
           "isE27": false,
           "ltBeschrijving": "",
           "kleuren": [
@@ -6646,7 +6046,7 @@
         },
         {
           "nummer": "41",
-          "naam": "FastFlex I",
+          "naam": "FastFlex I, asymmetrisch",
           "isE27": false,
           "ltBeschrijving": "",
           "kleuren": [
@@ -6678,7 +6078,7 @@
         },
         {
           "nummer": "42",
-          "naam": "FastFlex II",
+          "naam": "FastFlex II, asymmetrisch",
           "isE27": false,
           "ltBeschrijving": "",
           "kleuren": [
@@ -6710,7 +6110,7 @@
         },
         {
           "nummer": "43",
-          "naam": "FastFlex III",
+          "naam": "FastFlex III, asymmetrisch",
           "isE27": false,
           "ltBeschrijving": "",
           "kleuren": [
@@ -6742,7 +6142,7 @@
         },
         {
           "nummer": "44",
-          "naam": "FastFlex IV",
+          "naam": "FastFlex IV, asymmetrisch",
           "isE27": false,
           "ltBeschrijving": "",
           "kleuren": [
@@ -6774,7 +6174,7 @@
         },
         {
           "nummer": "45",
-          "naam": "FastFlex V",
+          "naam": "FastFlex V, symmetrisch",
           "isE27": false,
           "ltBeschrijving": "",
           "kleuren": [
@@ -6806,7 +6206,7 @@
         },
         {
           "nummer": "31",
-          "naam": "CircuLux symmetrisch",
+          "naam": "CircuLux, symmetrisch",
           "isE27": false,
           "ltBeschrijving": "",
           "kleuren": [
@@ -6838,7 +6238,7 @@
         },
         {
           "nummer": "32",
-          "naam": "CircuLux asymmetrisch",
+          "naam": "CircuLux, asymmetrisch",
           "isE27": false,
           "ltBeschrijving": "",
           "kleuren": [
@@ -6870,7 +6270,7 @@
         },
         {
           "nummer": "71",
-          "naam": "NU-LED symmetrisch",
+          "naam": "NU-LED met reflector, symmetrische spiegel",
           "isE27": false,
           "ltBeschrijving": "",
           "kleuren": [
@@ -6902,7 +6302,7 @@
         },
         {
           "nummer": "72",
-          "naam": "NU-LED asymmetrisch",
+          "naam": "NU-LED met reflector, asymmetrische spiegel",
           "isE27": false,
           "ltBeschrijving": "",
           "kleuren": [
@@ -6934,7 +6334,7 @@
         },
         {
           "nummer": "73",
-          "naam": "NU-LED met tube, symmetrisch",
+          "naam": "NU-LED met tube, symmetrische spiegel",
           "isE27": false,
           "ltBeschrijving": "",
           "kleuren": [
@@ -6966,7 +6366,7 @@
         },
         {
           "nummer": "74",
-          "naam": "NU-LED met tube, asymmetrisch",
+          "naam": "NU-LED met tube, asymmetrische spiegel",
           "isE27": false,
           "ltBeschrijving": "",
           "kleuren": [
@@ -6998,67 +6398,17 @@
         },
         {
           "nummer": "75",
-          "naam": "NU-LED RGBW symmetrisch",
+          "naam": "NU-LED RGBW, symmetrische spiegel",
           "isE27": false,
           "ltBeschrijving": "",
-          "kleuren": [
-            {
-              "naam": "2000K",
-              "nummer": "20"
-            },
-            {
-              "naam": "2200K",
-              "nummer": "22"
-            },
-            {
-              "naam": "2500K",
-              "nummer": "25"
-            },
-            {
-              "naam": "2700K",
-              "nummer": "27"
-            },
-            {
-              "naam": "3000K",
-              "nummer": "30"
-            },
-            {
-              "naam": "4000K",
-              "nummer": "40"
-            }
-          ]
+          "kleuren": []
         },
         {
           "nummer": "76",
-          "naam": "NU-LED RGBW asymmetrisch",
+          "naam": "NU-LED RGBW, asymmetrische spiegel",
           "isE27": false,
           "ltBeschrijving": "",
-          "kleuren": [
-            {
-              "naam": "2000K",
-              "nummer": "20"
-            },
-            {
-              "naam": "2200K",
-              "nummer": "22"
-            },
-            {
-              "naam": "2500K",
-              "nummer": "25"
-            },
-            {
-              "naam": "2700K",
-              "nummer": "27"
-            },
-            {
-              "naam": "3000K",
-              "nummer": "30"
-            },
-            {
-              "naam": "4000K",
-              "nummer": "40"
-            }
-          ]
+          "kleuren": []
         },
         {
           "nummer": "51",
@@ -7135,7 +6485,7 @@
       "lichttechnieken": [
         {
           "nummer": "41",
-          "naam": "FastFlex I",
+          "naam": "FastFlex I, asymmetrisch",
           "isE27": false,
           "ltBeschrijving": "",
           "kleuren": [
@@ -7167,7 +6517,7 @@
         },
         {
           "nummer": "42",
-          "naam": "FastFlex II",
+          "naam": "FastFlex II, asymmetrisch",
           "isE27": false,
           "ltBeschrijving": "",
           "kleuren": [
@@ -7199,7 +6549,7 @@
         },
         {
           "nummer": "43",
-          "naam": "FastFlex III",
+          "naam": "FastFlex III, asymmetrisch",
           "isE27": false,
           "ltBeschrijving": "",
           "kleuren": [
@@ -7231,7 +6581,7 @@
         },
         {
           "nummer": "44",
-          "naam": "FastFlex IV",
+          "naam": "FastFlex IV, asymmetrisch",
           "isE27": false,
           "ltBeschrijving": "",
           "kleuren": [
@@ -7263,7 +6613,7 @@
         },
         {
           "nummer": "45",
-          "naam": "FastFlex V",
+          "naam": "FastFlex V, symmetrisch",
           "isE27": false,
           "ltBeschrijving": "",
           "kleuren": [
@@ -7316,7 +6666,7 @@
         },
         {
           "nummer": "41",
-          "naam": "FastFlex I",
+          "naam": "FastFlex I, asymmetrisch",
           "isE27": false,
           "ltBeschrijving": "",
           "kleuren": [
@@ -7348,7 +6698,7 @@
         },
         {
           "nummer": "42",
-          "naam": "FastFlex II",
+          "naam": "FastFlex II, asymmetrisch",
           "isE27": false,
           "ltBeschrijving": "",
           "kleuren": [
@@ -7380,7 +6730,7 @@
         },
         {
           "nummer": "43",
-          "naam": "FastFlex III",
+          "naam": "FastFlex III, asymmetrisch",
           "isE27": false,
           "ltBeschrijving": "",
           "kleuren": [
@@ -7412,7 +6762,7 @@
         },
         {
           "nummer": "44",
-          "naam": "FastFlex IV",
+          "naam": "FastFlex IV, asymmetrisch",
           "isE27": false,
           "ltBeschrijving": "",
           "kleuren": [
@@ -7444,7 +6794,7 @@
         },
         {
           "nummer": "45",
-          "naam": "FastFlex V",
+          "naam": "FastFlex V, symmetrisch",
           "isE27": false,
           "ltBeschrijving": "",
           "kleuren": [
@@ -7497,7 +6847,7 @@
         },
         {
           "nummer": "41",
-          "naam": "FastFlex I",
+          "naam": "FastFlex I, asymmetrisch",
           "isE27": false,
           "ltBeschrijving": "",
           "kleuren": [
@@ -7529,7 +6879,7 @@
         },
         {
           "nummer": "42",
-          "naam": "FastFlex II",
+          "naam": "FastFlex II, asymmetrisch",
           "isE27": false,
           "ltBeschrijving": "",
           "kleuren": [
@@ -7561,7 +6911,7 @@
         },
         {
           "nummer": "43",
-          "naam": "FastFlex III",
+          "naam": "FastFlex III, asymmetrisch",
           "isE27": false,
           "ltBeschrijving": "",
           "kleuren": [
@@ -7593,7 +6943,7 @@
         },
         {
           "nummer": "44",
-          "naam": "FastFlex IV",
+          "naam": "FastFlex IV, asymmetrisch",
           "isE27": false,
           "ltBeschrijving": "",
           "kleuren": [
@@ -7625,7 +6975,7 @@
         },
         {
           "nummer": "45",
-          "naam": "FastFlex V",
+          "naam": "FastFlex V, symmetrisch",
           "isE27": false,
           "ltBeschrijving": "",
           "kleuren": [
@@ -7657,7 +7007,7 @@
         },
         {
           "nummer": "31",
-          "naam": "CircuLux symmetrisch",
+          "naam": "CircuLux, symmetrisch",
           "isE27": false,
           "ltBeschrijving": "",
           "kleuren": [
@@ -7689,7 +7039,7 @@
         },
         {
           "nummer": "32",
-          "naam": "CircuLux asymmetrisch",
+          "naam": "CircuLux, asymmetrisch",
           "isE27": false,
           "ltBeschrijving": "",
           "kleuren": [
@@ -7721,7 +7071,7 @@
         },
         {
           "nummer": "71",
-          "naam": "NU-LED symmetrisch",
+          "naam": "NU-LED met reflector, symmetrische spiegel",
           "isE27": false,
           "ltBeschrijving": "",
           "kleuren": [
@@ -7753,7 +7103,7 @@
         },
         {
           "nummer": "72",
-          "naam": "NU-LED asymmetrisch",
+          "naam": "NU-LED met reflector, asymmetrische spiegel",
           "isE27": false,
           "ltBeschrijving": "",
           "kleuren": [
@@ -7785,7 +7135,7 @@
         },
         {
           "nummer": "73",
-          "naam": "NU-LED met tube, symmetrisch",
+          "naam": "NU-LED met tube, symmetrische spiegel",
           "isE27": false,
           "ltBeschrijving": "",
           "kleuren": [
@@ -7817,7 +7167,7 @@
         },
         {
           "nummer": "74",
-          "naam": "NU-LED met tube, asymmetrisch",
+          "naam": "NU-LED met tube, asymmetrische spiegel",
           "isE27": false,
           "ltBeschrijving": "",
           "kleuren": [
@@ -7849,67 +7199,17 @@
         },
         {
           "nummer": "75",
-          "naam": "NU-LED RGBW symmetrisch",
+          "naam": "NU-LED RGBW, symmetrische spiegel",
           "isE27": false,
           "ltBeschrijving": "",
-          "kleuren": [
-            {
-              "naam": "2000K",
-              "nummer": "20"
-            },
-            {
-              "naam": "2200K",
-              "nummer": "22"
-            },
-            {
-              "naam": "2500K",
-              "nummer": "25"
-            },
-            {
-              "naam": "2700K",
-              "nummer": "27"
-            },
-            {
-              "naam": "3000K",
-              "nummer": "30"
-            },
-            {
-              "naam": "4000K",
-              "nummer": "40"
-            }
-          ]
+          "kleuren": []
         },
         {
           "nummer": "76",
-          "naam": "NU-LED RGBW asymmetrisch",
+          "naam": "NU-LED RGBW, asymmetrische spiegel",
           "isE27": false,
           "ltBeschrijving": "",
-          "kleuren": [
-            {
-              "naam": "2000K",
-              "nummer": "20"
-            },
-            {
-              "naam": "2200K",
-              "nummer": "22"
-            },
-            {
-              "naam": "2500K",
-              "nummer": "25"
-            },
-            {
-              "naam": "2700K",
-              "nummer": "27"
-            },
-            {
-              "naam": "3000K",
-              "nummer": "30"
-            },
-            {
-              "naam": "4000K",
-              "nummer": "40"
-            }
-          ]
+          "kleuren": []
         },
         {
           "nummer": "51",
@@ -7986,7 +7286,7 @@
       "lichttechnieken": [
         {
           "nummer": "41",
-          "naam": "FastFlex I",
+          "naam": "FastFlex I, asymmetrisch",
           "isE27": false,
           "ltBeschrijving": "",
           "kleuren": [
@@ -8018,7 +7318,7 @@
         },
         {
           "nummer": "42",
-          "naam": "FastFlex II",
+          "naam": "FastFlex II, asymmetrisch",
           "isE27": false,
           "ltBeschrijving": "",
           "kleuren": [
@@ -8050,7 +7350,7 @@
         },
         {
           "nummer": "43",
-          "naam": "FastFlex III",
+          "naam": "FastFlex III, asymmetrisch",
           "isE27": false,
           "ltBeschrijving": "",
           "kleuren": [
@@ -8082,7 +7382,7 @@
         },
         {
           "nummer": "44",
-          "naam": "FastFlex IV",
+          "naam": "FastFlex IV, asymmetrisch",
           "isE27": false,
           "ltBeschrijving": "",
           "kleuren": [
@@ -8114,7 +7414,7 @@
         },
         {
           "nummer": "45",
-          "naam": "FastFlex V",
+          "naam": "FastFlex V, symmetrisch",
           "isE27": false,
           "ltBeschrijving": "",
           "kleuren": [
@@ -8179,7 +7479,7 @@
         },
         {
           "nummer": "41",
-          "naam": "FastFlex I",
+          "naam": "FastFlex I, asymmetrisch",
           "isE27": false,
           "ltBeschrijving": "",
           "kleuren": [
@@ -8211,7 +7511,7 @@
         },
         {
           "nummer": "42",
-          "naam": "FastFlex II",
+          "naam": "FastFlex II, asymmetrisch",
           "isE27": false,
           "ltBeschrijving": "",
           "kleuren": [
@@ -8243,7 +7543,7 @@
         },
         {
           "nummer": "43",
-          "naam": "FastFlex III",
+          "naam": "FastFlex III, asymmetrisch",
           "isE27": false,
           "ltBeschrijving": "",
           "kleuren": [
@@ -8275,7 +7575,7 @@
         },
         {
           "nummer": "44",
-          "naam": "FastFlex IV",
+          "naam": "FastFlex IV, asymmetrisch",
           "isE27": false,
           "ltBeschrijving": "",
           "kleuren": [
@@ -8307,7 +7607,7 @@
         },
         {
           "nummer": "45",
-          "naam": "FastFlex V",
+          "naam": "FastFlex V, symmetrisch",
           "isE27": false,
           "ltBeschrijving": "",
           "kleuren": [
@@ -8339,7 +7639,7 @@
         },
         {
           "nummer": "31",
-          "naam": "CircuLux symmetrisch",
+          "naam": "CircuLux, symmetrisch",
           "isE27": false,
           "ltBeschrijving": "",
           "kleuren": [
@@ -8371,7 +7671,7 @@
         },
         {
           "nummer": "32",
-          "naam": "CircuLux asymmetrisch",
+          "naam": "CircuLux, asymmetrisch",
           "isE27": false,
           "ltBeschrijving": "",
           "kleuren": [
@@ -8403,7 +7703,7 @@
         },
         {
           "nummer": "71",
-          "naam": "NU-LED symmetrisch",
+          "naam": "NU-LED met reflector, symmetrische spiegel",
           "isE27": false,
           "ltBeschrijving": "",
           "kleuren": [
@@ -8435,7 +7735,7 @@
         },
         {
           "nummer": "72",
-          "naam": "NU-LED asymmetrisch",
+          "naam": "NU-LED met reflector, asymmetrische spiegel",
           "isE27": false,
           "ltBeschrijving": "",
           "kleuren": [
@@ -8467,7 +7767,7 @@
         },
         {
           "nummer": "73",
-          "naam": "NU-LED met tube, symmetrisch",
+          "naam": "NU-LED met tube, symmetrische spiegel",
           "isE27": false,
           "ltBeschrijving": "",
           "kleuren": [
@@ -8499,7 +7799,7 @@
         },
         {
           "nummer": "74",
-          "naam": "NU-LED met tube, asymmetrisch",
+          "naam": "NU-LED met tube, asymmetrische spiegel",
           "isE27": false,
           "ltBeschrijving": "",
           "kleuren": [
@@ -8531,67 +7831,17 @@
         },
         {
           "nummer": "75",
-          "naam": "NU-LED RGBW symmetrisch",
+          "naam": "NU-LED RGBW, symmetrische spiegel",
           "isE27": false,
           "ltBeschrijving": "",
-          "kleuren": [
-            {
-              "naam": "2000K",
-              "nummer": "20"
-            },
-            {
-              "naam": "2200K",
-              "nummer": "22"
-            },
-            {
-              "naam": "2500K",
-              "nummer": "25"
-            },
-            {
-              "naam": "2700K",
-              "nummer": "27"
-            },
-            {
-              "naam": "3000K",
-              "nummer": "30"
-            },
-            {
-              "naam": "4000K",
-              "nummer": "40"
-            }
-          ]
+          "kleuren": []
         },
         {
           "nummer": "76",
-          "naam": "NU-LED RGBW asymmetrisch",
+          "naam": "NU-LED RGBW, asymmetrische spiegel",
           "isE27": false,
           "ltBeschrijving": "",
-          "kleuren": [
-            {
-              "naam": "2000K",
-              "nummer": "20"
-            },
-            {
-              "naam": "2200K",
-              "nummer": "22"
-            },
-            {
-              "naam": "2500K",
-              "nummer": "25"
-            },
-            {
-              "naam": "2700K",
-              "nummer": "27"
-            },
-            {
-              "naam": "3000K",
-              "nummer": "30"
-            },
-            {
-              "naam": "4000K",
-              "nummer": "40"
-            }
-          ]
+          "kleuren": []
         },
         {
           "nummer": "51",
@@ -8680,7 +7930,7 @@
         },
         {
           "nummer": "41",
-          "naam": "FastFlex I",
+          "naam": "FastFlex I, asymmetrisch",
           "isE27": false,
           "ltBeschrijving": "",
           "kleuren": [
@@ -8712,7 +7962,7 @@
         },
         {
           "nummer": "42",
-          "naam": "FastFlex II",
+          "naam": "FastFlex II, asymmetrisch",
           "isE27": false,
           "ltBeschrijving": "",
           "kleuren": [
@@ -8744,7 +7994,7 @@
         },
         {
           "nummer": "43",
-          "naam": "FastFlex III",
+          "naam": "FastFlex III, asymmetrisch",
           "isE27": false,
           "ltBeschrijving": "",
           "kleuren": [
@@ -8776,7 +8026,7 @@
         },
         {
           "nummer": "44",
-          "naam": "FastFlex IV",
+          "naam": "FastFlex IV, asymmetrisch",
           "isE27": false,
           "ltBeschrijving": "",
           "kleuren": [
@@ -8808,7 +8058,7 @@
         },
         {
           "nummer": "45",
-          "naam": "FastFlex V",
+          "naam": "FastFlex V, symmetrisch",
           "isE27": false,
           "ltBeschrijving": "",
           "kleuren": [
@@ -8841,7 +8091,7 @@
       ]
     },
     {
-      "naam": "Leidse Kap",
+      "naam": "Leidse Kap Basic",
       "artikelnummer": "11.22.005",
       "beschrijving": "Uitvoering Basic, ambachtelijk vervaardigd van koper, met bronzen onderstel, vierkante snuiver met bronzen puntknop en heldere, slagvaste beglazing.",
       "opzetmaat": "65",
@@ -8861,7 +8111,7 @@
         },
         {
           "nummer": "21",
-          "naam": "ND-LED symmetrisch",
+          "naam": "ND-LED, symmetrisch",
           "isE27": false,
           "ltBeschrijving": "",
           "kleuren": [
@@ -8893,7 +8143,7 @@
         },
         {
           "nummer": "22",
-          "naam": "ND-LED asymmetrisch",
+          "naam": "ND-LED, asymmetrisch",
           "isE27": false,
           "ltBeschrijving": "",
           "kleuren": [
@@ -8925,7 +8175,7 @@
         },
         {
           "nummer": "41",
-          "naam": "FastFlex I",
+          "naam": "FastFlex I, asymmetrisch",
           "isE27": false,
           "ltBeschrijving": "",
           "kleuren": [
@@ -8957,7 +8207,7 @@
         },
         {
           "nummer": "42",
-          "naam": "FastFlex II",
+          "naam": "FastFlex II, asymmetrisch",
           "isE27": false,
           "ltBeschrijving": "",
           "kleuren": [
@@ -8989,7 +8239,7 @@
         },
         {
           "nummer": "43",
-          "naam": "FastFlex III",
+          "naam": "FastFlex III, asymmetrisch",
           "isE27": false,
           "ltBeschrijving": "",
           "kleuren": [
@@ -9021,7 +8271,7 @@
         },
         {
           "nummer": "44",
-          "naam": "FastFlex IV",
+          "naam": "FastFlex IV, asymmetrisch",
           "isE27": false,
           "ltBeschrijving": "",
           "kleuren": [
@@ -9053,7 +8303,7 @@
         },
         {
           "nummer": "45",
-          "naam": "FastFlex V",
+          "naam": "FastFlex V, symmetrisch",
           "isE27": false,
           "ltBeschrijving": "",
           "kleuren": [
@@ -9085,7 +8335,7 @@
         },
         {
           "nummer": "31",
-          "naam": "CircuLux symmetrisch",
+          "naam": "CircuLux, symmetrisch",
           "isE27": false,
           "ltBeschrijving": "",
           "kleuren": [
@@ -9117,7 +8367,7 @@
         },
         {
           "nummer": "32",
-          "naam": "CircuLux asymmetrisch",
+          "naam": "CircuLux, asymmetrisch",
           "isE27": false,
           "ltBeschrijving": "",
           "kleuren": [
@@ -9149,7 +8399,7 @@
         },
         {
           "nummer": "71",
-          "naam": "NU-LED symmetrisch",
+          "naam": "NU-LED met reflector, symmetrische spiegel",
           "isE27": false,
           "ltBeschrijving": "",
           "kleuren": [
@@ -9181,7 +8431,7 @@
         },
         {
           "nummer": "72",
-          "naam": "NU-LED asymmetrisch",
+          "naam": "NU-LED met reflector, asymmetrische spiegel",
           "isE27": false,
           "ltBeschrijving": "",
           "kleuren": [
@@ -9213,7 +8463,7 @@
         },
         {
           "nummer": "73",
-          "naam": "NU-LED met tube, symmetrisch",
+          "naam": "NU-LED met tube, symmetrische spiegel",
           "isE27": false,
           "ltBeschrijving": "",
           "kleuren": [
@@ -9245,7 +8495,7 @@
         },
         {
           "nummer": "74",
-          "naam": "NU-LED met tube, asymmetrisch",
+          "naam": "NU-LED met tube, asymmetrische spiegel",
           "isE27": false,
           "ltBeschrijving": "",
           "kleuren": [
@@ -9277,67 +8527,17 @@
         },
         {
           "nummer": "75",
-          "naam": "NU-LED RGBW symmetrisch",
+          "naam": "NU-LED RGBW, symmetrische spiegel",
           "isE27": false,
           "ltBeschrijving": "",
-          "kleuren": [
-            {
-              "naam": "2000K",
-              "nummer": "20"
-            },
-            {
-              "naam": "2200K",
-              "nummer": "22"
-            },
-            {
-              "naam": "2500K",
-              "nummer": "25"
-            },
-            {
-              "naam": "2700K",
-              "nummer": "27"
-            },
-            {
-              "naam": "3000K",
-              "nummer": "30"
-            },
-            {
-              "naam": "4000K",
-              "nummer": "40"
-            }
-          ]
+          "kleuren": []
         },
         {
           "nummer": "76",
-          "naam": "NU-LED RGBW asymmetrisch",
+          "naam": "NU-LED RGBW, asymmetrische spiegel",
           "isE27": false,
           "ltBeschrijving": "",
-          "kleuren": [
-            {
-              "naam": "2000K",
-              "nummer": "20"
-            },
-            {
-              "naam": "2200K",
-              "nummer": "22"
-            },
-            {
-              "naam": "2500K",
-              "nummer": "25"
-            },
-            {
-              "naam": "2700K",
-              "nummer": "27"
-            },
-            {
-              "naam": "3000K",
-              "nummer": "30"
-            },
-            {
-              "naam": "4000K",
-              "nummer": "40"
-            }
-          ]
+          "kleuren": []
         },
         {
           "nummer": "51",
@@ -9406,7 +8606,7 @@
       ]
     },
     {
-      "naam": "Leidse Kap",
+      "naam": "Leidse Kap Elegance",
       "artikelnummer": "11.22.002",
       "beschrijving": "Uitvoering Elegance, ambachtelijk vervaardigd van koper, met bronzen onderstel, vierkante snuiver met bronzen puntknop en heldere, slagvaste beglazing.",
       "opzetmaat": "65",
@@ -9426,7 +8626,7 @@
         },
         {
           "nummer": "21",
-          "naam": "ND-LED symmetrisch",
+          "naam": "ND-LED, symmetrisch",
           "isE27": false,
           "ltBeschrijving": "",
           "kleuren": [
@@ -9458,7 +8658,7 @@
         },
         {
           "nummer": "22",
-          "naam": "ND-LED asymmetrisch",
+          "naam": "ND-LED, asymmetrisch",
           "isE27": false,
           "ltBeschrijving": "",
           "kleuren": [
@@ -9490,7 +8690,7 @@
         },
         {
           "nummer": "41",
-          "naam": "FastFlex I",
+          "naam": "FastFlex I, asymmetrisch",
           "isE27": false,
           "ltBeschrijving": "",
           "kleuren": [
@@ -9522,7 +8722,7 @@
         },
         {
           "nummer": "42",
-          "naam": "FastFlex II",
+          "naam": "FastFlex II, asymmetrisch",
           "isE27": false,
           "ltBeschrijving": "",
           "kleuren": [
@@ -9554,7 +8754,7 @@
         },
         {
           "nummer": "43",
-          "naam": "FastFlex III",
+          "naam": "FastFlex III, asymmetrisch",
           "isE27": false,
           "ltBeschrijving": "",
           "kleuren": [
@@ -9586,7 +8786,7 @@
         },
         {
           "nummer": "44",
-          "naam": "FastFlex IV",
+          "naam": "FastFlex IV, asymmetrisch",
           "isE27": false,
           "ltBeschrijving": "",
           "kleuren": [
@@ -9618,7 +8818,7 @@
         },
         {
           "nummer": "45",
-          "naam": "FastFlex V",
+          "naam": "FastFlex V, symmetrisch",
           "isE27": false,
           "ltBeschrijving": "",
           "kleuren": [
@@ -9650,7 +8850,7 @@
         },
         {
           "nummer": "31",
-          "naam": "CircuLux symmetrisch",
+          "naam": "CircuLux, symmetrisch",
           "isE27": false,
           "ltBeschrijving": "",
           "kleuren": [
@@ -9682,7 +8882,7 @@
         },
         {
           "nummer": "32",
-          "naam": "CircuLux asymmetrisch",
+          "naam": "CircuLux, asymmetrisch",
           "isE27": false,
           "ltBeschrijving": "",
           "kleuren": [
@@ -9714,7 +8914,7 @@
         },
         {
           "nummer": "71",
-          "naam": "NU-LED symmetrisch",
+          "naam": "NU-LED met reflector, symmetrische spiegel",
           "isE27": false,
           "ltBeschrijving": "",
           "kleuren": [
@@ -9746,7 +8946,7 @@
         },
         {
           "nummer": "72",
-          "naam": "NU-LED asymmetrisch",
+          "naam": "NU-LED met reflector, asymmetrische spiegel",
           "isE27": false,
           "ltBeschrijving": "",
           "kleuren": [
@@ -9778,7 +8978,7 @@
         },
         {
           "nummer": "73",
-          "naam": "NU-LED met tube, symmetrisch",
+          "naam": "NU-LED met tube, symmetrische spiegel",
           "isE27": false,
           "ltBeschrijving": "",
           "kleuren": [
@@ -9810,7 +9010,7 @@
         },
         {
           "nummer": "74",
-          "naam": "NU-LED met tube, asymmetrisch",
+          "naam": "NU-LED met tube, asymmetrische spiegel",
           "isE27": false,
           "ltBeschrijving": "",
           "kleuren": [
@@ -9842,67 +9042,17 @@
         },
         {
           "nummer": "75",
-          "naam": "NU-LED RGBW symmetrisch",
+          "naam": "NU-LED RGBW, symmetrische spiegel",
           "isE27": false,
           "ltBeschrijving": "",
-          "kleuren": [
-            {
-              "naam": "2000K",
-              "nummer": "20"
-            },
-            {
-              "naam": "2200K",
-              "nummer": "22"
-            },
-            {
-              "naam": "2500K",
-              "nummer": "25"
-            },
-            {
-              "naam": "2700K",
-              "nummer": "27"
-            },
-            {
-              "naam": "3000K",
-              "nummer": "30"
-            },
-            {
-              "naam": "4000K",
-              "nummer": "40"
-            }
-          ]
+          "kleuren": []
         },
         {
           "nummer": "76",
-          "naam": "NU-LED RGBW asymmetrisch",
+          "naam": "NU-LED RGBW, asymmetrische spiegel",
           "isE27": false,
           "ltBeschrijving": "",
-          "kleuren": [
-            {
-              "naam": "2000K",
-              "nummer": "20"
-            },
-            {
-              "naam": "2200K",
-              "nummer": "22"
-            },
-            {
-              "naam": "2500K",
-              "nummer": "25"
-            },
-            {
-              "naam": "2700K",
-              "nummer": "27"
-            },
-            {
-              "naam": "3000K",
-              "nummer": "30"
-            },
-            {
-              "naam": "4000K",
-              "nummer": "40"
-            }
-          ]
+          "kleuren": []
         },
         {
           "nummer": "51",
@@ -9991,7 +9141,7 @@
         },
         {
           "nummer": "21",
-          "naam": "ND-LED symmetrisch",
+          "naam": "ND-LED, symmetrisch",
           "isE27": false,
           "ltBeschrijving": "",
           "kleuren": [
@@ -10023,7 +9173,7 @@
         },
         {
           "nummer": "22",
-          "naam": "ND-LED asymmetrisch",
+          "naam": "ND-LED, asymmetrisch",
           "isE27": false,
           "ltBeschrijving": "",
           "kleuren": [
@@ -10055,7 +9205,7 @@
         },
         {
           "nummer": "41",
-          "naam": "FastFlex I",
+          "naam": "FastFlex I, asymmetrisch",
           "isE27": false,
           "ltBeschrijving": "",
           "kleuren": [
@@ -10087,7 +9237,7 @@
         },
         {
           "nummer": "42",
-          "naam": "FastFlex II",
+          "naam": "FastFlex II, asymmetrisch",
           "isE27": false,
           "ltBeschrijving": "",
           "kleuren": [
@@ -10119,7 +9269,7 @@
         },
         {
           "nummer": "43",
-          "naam": "FastFlex III",
+          "naam": "FastFlex III, asymmetrisch",
           "isE27": false,
           "ltBeschrijving": "",
           "kleuren": [
@@ -10151,7 +9301,7 @@
         },
         {
           "nummer": "44",
-          "naam": "FastFlex IV",
+          "naam": "FastFlex IV, asymmetrisch",
           "isE27": false,
           "ltBeschrijving": "",
           "kleuren": [
@@ -10183,7 +9333,7 @@
         },
         {
           "nummer": "45",
-          "naam": "FastFlex V",
+          "naam": "FastFlex V, symmetrisch",
           "isE27": false,
           "ltBeschrijving": "",
           "kleuren": [
@@ -10215,7 +9365,7 @@
         },
         {
           "nummer": "31",
-          "naam": "CircuLux symmetrisch",
+          "naam": "CircuLux, symmetrisch",
           "isE27": false,
           "ltBeschrijving": "",
           "kleuren": [
@@ -10247,7 +9397,7 @@
         },
         {
           "nummer": "32",
-          "naam": "CircuLux asymmetrisch",
+          "naam": "CircuLux, asymmetrisch",
           "isE27": false,
           "ltBeschrijving": "",
           "kleuren": [
@@ -10279,7 +9429,7 @@
         },
         {
           "nummer": "71",
-          "naam": "NU-LED symmetrisch",
+          "naam": "NU-LED met reflector, symmetrische spiegel",
           "isE27": false,
           "ltBeschrijving": "",
           "kleuren": [
@@ -10311,7 +9461,7 @@
         },
         {
           "nummer": "72",
-          "naam": "NU-LED asymmetrisch",
+          "naam": "NU-LED met reflector, asymmetrische spiegel",
           "isE27": false,
           "ltBeschrijving": "",
           "kleuren": [
@@ -10343,7 +9493,7 @@
         },
         {
           "nummer": "73",
-          "naam": "NU-LED met tube, symmetrisch",
+          "naam": "NU-LED met tube, symmetrische spiegel",
           "isE27": false,
           "ltBeschrijving": "",
           "kleuren": [
@@ -10375,7 +9525,7 @@
         },
         {
           "nummer": "74",
-          "naam": "NU-LED met tube, asymmetrisch",
+          "naam": "NU-LED met tube, asymmetrische spiegel",
           "isE27": false,
           "ltBeschrijving": "",
           "kleuren": [
@@ -10407,67 +9557,17 @@
         },
         {
           "nummer": "75",
-          "naam": "NU-LED RGBW symmetrisch",
+          "naam": "NU-LED RGBW, symmetrische spiegel",
           "isE27": false,
           "ltBeschrijving": "",
-          "kleuren": [
-            {
-              "naam": "2000K",
-              "nummer": "20"
-            },
-            {
-              "naam": "2200K",
-              "nummer": "22"
-            },
-            {
-              "naam": "2500K",
-              "nummer": "25"
-            },
-            {
-              "naam": "2700K",
-              "nummer": "27"
-            },
-            {
-              "naam": "3000K",
-              "nummer": "30"
-            },
-            {
-              "naam": "4000K",
-              "nummer": "40"
-            }
-          ]
+          "kleuren": []
         },
         {
           "nummer": "76",
-          "naam": "NU-LED RGBW asymmetrisch",
+          "naam": "NU-LED RGBW, asymmetrische spiegel",
           "isE27": false,
           "ltBeschrijving": "",
-          "kleuren": [
-            {
-              "naam": "2000K",
-              "nummer": "20"
-            },
-            {
-              "naam": "2200K",
-              "nummer": "22"
-            },
-            {
-              "naam": "2500K",
-              "nummer": "25"
-            },
-            {
-              "naam": "2700K",
-              "nummer": "27"
-            },
-            {
-              "naam": "3000K",
-              "nummer": "30"
-            },
-            {
-              "naam": "4000K",
-              "nummer": "40"
-            }
-          ]
+          "kleuren": []
         },
         {
           "nummer": "51",
@@ -10577,7 +9677,7 @@
         },
         {
           "nummer": "41",
-          "naam": "FastFlex I",
+          "naam": "FastFlex I, asymmetrisch",
           "isE27": false,
           "ltBeschrijving": "",
           "kleuren": [
@@ -10609,7 +9709,7 @@
         },
         {
           "nummer": "42",
-          "naam": "FastFlex II",
+          "naam": "FastFlex II, asymmetrisch",
           "isE27": false,
           "ltBeschrijving": "",
           "kleuren": [
@@ -10641,7 +9741,7 @@
         },
         {
           "nummer": "43",
-          "naam": "FastFlex III",
+          "naam": "FastFlex III, asymmetrisch",
           "isE27": false,
           "ltBeschrijving": "",
           "kleuren": [
@@ -10673,7 +9773,7 @@
         },
         {
           "nummer": "44",
-          "naam": "FastFlex IV",
+          "naam": "FastFlex IV, asymmetrisch",
           "isE27": false,
           "ltBeschrijving": "",
           "kleuren": [
@@ -10705,7 +9805,7 @@
         },
         {
           "nummer": "45",
-          "naam": "FastFlex V",
+          "naam": "FastFlex V, symmetrisch",
           "isE27": false,
           "ltBeschrijving": "",
           "kleuren": [
@@ -10737,7 +9837,7 @@
         },
         {
           "nummer": "31",
-          "naam": "CircuLux symmetrisch",
+          "naam": "CircuLux, symmetrisch",
           "isE27": false,
           "ltBeschrijving": "",
           "kleuren": [
@@ -10769,7 +9869,7 @@
         },
         {
           "nummer": "32",
-          "naam": "CircuLux asymmetrisch",
+          "naam": "CircuLux, asymmetrisch",
           "isE27": false,
           "ltBeschrijving": "",
           "kleuren": [
@@ -10822,7 +9922,7 @@
         },
         {
           "nummer": "41",
-          "naam": "FastFlex I",
+          "naam": "FastFlex I, asymmetrisch",
           "isE27": false,
           "ltBeschrijving": "",
           "kleuren": [
@@ -10854,7 +9954,7 @@
         },
         {
           "nummer": "42",
-          "naam": "FastFlex II",
+          "naam": "FastFlex II, asymmetrisch",
           "isE27": false,
           "ltBeschrijving": "",
           "kleuren": [
@@ -10886,7 +9986,7 @@
         },
         {
           "nummer": "43",
-          "naam": "FastFlex III",
+          "naam": "FastFlex III, asymmetrisch",
           "isE27": false,
           "ltBeschrijving": "",
           "kleuren": [
@@ -10918,7 +10018,7 @@
         },
         {
           "nummer": "44",
-          "naam": "FastFlex IV",
+          "naam": "FastFlex IV, asymmetrisch",
           "isE27": false,
           "ltBeschrijving": "",
           "kleuren": [
@@ -10950,7 +10050,7 @@
         },
         {
           "nummer": "45",
-          "naam": "FastFlex V",
+          "naam": "FastFlex V, symmetrisch",
           "isE27": false,
           "ltBeschrijving": "",
           "kleuren": [
@@ -10982,7 +10082,7 @@
         },
         {
           "nummer": "31",
-          "naam": "CircuLux symmetrisch",
+          "naam": "CircuLux, symmetrisch",
           "isE27": false,
           "ltBeschrijving": "",
           "kleuren": [
@@ -11014,7 +10114,7 @@
         },
         {
           "nummer": "32",
-          "naam": "CircuLux asymmetrisch",
+          "naam": "CircuLux, asymmetrisch",
           "isE27": false,
           "ltBeschrijving": "",
           "kleuren": [
@@ -11088,7 +10188,7 @@
         },
         {
           "nummer": "41",
-          "naam": "FastFlex I",
+          "naam": "FastFlex I, asymmetrisch",
           "isE27": false,
           "ltBeschrijving": "",
           "kleuren": [
@@ -11120,7 +10220,7 @@
         },
         {
           "nummer": "42",
-          "naam": "FastFlex II",
+          "naam": "FastFlex II, asymmetrisch",
           "isE27": false,
           "ltBeschrijving": "",
           "kleuren": [
@@ -11152,7 +10252,7 @@
         },
         {
           "nummer": "43",
-          "naam": "FastFlex III",
+          "naam": "FastFlex III, asymmetrisch",
           "isE27": false,
           "ltBeschrijving": "",
           "kleuren": [
@@ -11184,7 +10284,7 @@
         },
         {
           "nummer": "44",
-          "naam": "FastFlex IV",
+          "naam": "FastFlex IV, asymmetrisch",
           "isE27": false,
           "ltBeschrijving": "",
           "kleuren": [
@@ -11216,7 +10316,7 @@
         },
         {
           "nummer": "45",
-          "naam": "FastFlex V",
+          "naam": "FastFlex V, symmetrisch",
           "isE27": false,
           "ltBeschrijving": "",
           "kleuren": [
@@ -11269,7 +10369,7 @@
         },
         {
           "nummer": "41",
-          "naam": "FastFlex I",
+          "naam": "FastFlex I, asymmetrisch",
           "isE27": false,
           "ltBeschrijving": "",
           "kleuren": [
@@ -11301,7 +10401,7 @@
         },
         {
           "nummer": "42",
-          "naam": "FastFlex II",
+          "naam": "FastFlex II, asymmetrisch",
           "isE27": false,
           "ltBeschrijving": "",
           "kleuren": [
@@ -11333,7 +10433,7 @@
         },
         {
           "nummer": "43",
-          "naam": "FastFlex III",
+          "naam": "FastFlex III, asymmetrisch",
           "isE27": false,
           "ltBeschrijving": "",
           "kleuren": [
@@ -11365,7 +10465,7 @@
         },
         {
           "nummer": "44",
-          "naam": "FastFlex IV",
+          "naam": "FastFlex IV, asymmetrisch",
           "isE27": false,
           "ltBeschrijving": "",
           "kleuren": [
@@ -11397,7 +10497,7 @@
         },
         {
           "nummer": "45",
-          "naam": "FastFlex V",
+          "naam": "FastFlex V, symmetrisch",
           "isE27": false,
           "ltBeschrijving": "",
           "kleuren": [
@@ -11429,7 +10529,7 @@
         },
         {
           "nummer": "31",
-          "naam": "CircuLux symmetrisch",
+          "naam": "CircuLux, symmetrisch",
           "isE27": false,
           "ltBeschrijving": "",
           "kleuren": [
@@ -11461,7 +10561,7 @@
         },
         {
           "nummer": "32",
-          "naam": "CircuLux asymmetrisch",
+          "naam": "CircuLux, asymmetrisch",
           "isE27": false,
           "ltBeschrijving": "",
           "kleuren": [
@@ -11493,7 +10593,7 @@
         },
         {
           "nummer": "71",
-          "naam": "NU-LED symmetrisch",
+          "naam": "NU-LED met reflector, symmetrische spiegel",
           "isE27": false,
           "ltBeschrijving": "",
           "kleuren": [
@@ -11525,7 +10625,7 @@
         },
         {
           "nummer": "72",
-          "naam": "NU-LED asymmetrisch",
+          "naam": "NU-LED met reflector, asymmetrische spiegel",
           "isE27": false,
           "ltBeschrijving": "",
           "kleuren": [
@@ -11557,7 +10657,7 @@
         },
         {
           "nummer": "73",
-          "naam": "NU-LED met tube, symmetrisch",
+          "naam": "NU-LED met tube, symmetrische spiegel",
           "isE27": false,
           "ltBeschrijving": "",
           "kleuren": [
@@ -11589,7 +10689,7 @@
         },
         {
           "nummer": "74",
-          "naam": "NU-LED met tube, asymmetrisch",
+          "naam": "NU-LED met tube, asymmetrische spiegel",
           "isE27": false,
           "ltBeschrijving": "",
           "kleuren": [
@@ -11621,67 +10721,17 @@
         },
         {
           "nummer": "75",
-          "naam": "NU-LED RGBW symmetrisch",
+          "naam": "NU-LED RGBW, symmetrische spiegel",
           "isE27": false,
           "ltBeschrijving": "",
-          "kleuren": [
-            {
-              "naam": "2000K",
-              "nummer": "20"
-            },
-            {
-              "naam": "2200K",
-              "nummer": "22"
-            },
-            {
-              "naam": "2500K",
-              "nummer": "25"
-            },
-            {
-              "naam": "2700K",
-              "nummer": "27"
-            },
-            {
-              "naam": "3000K",
-              "nummer": "30"
-            },
-            {
-              "naam": "4000K",
-              "nummer": "40"
-            }
-          ]
+          "kleuren": []
         },
         {
           "nummer": "76",
-          "naam": "NU-LED RGBW asymmetrisch",
+          "naam": "NU-LED RGBW, asymmetrische spiegel",
           "isE27": false,
           "ltBeschrijving": "",
-          "kleuren": [
-            {
-              "naam": "2000K",
-              "nummer": "20"
-            },
-            {
-              "naam": "2200K",
-              "nummer": "22"
-            },
-            {
-              "naam": "2500K",
-              "nummer": "25"
-            },
-            {
-              "naam": "2700K",
-              "nummer": "27"
-            },
-            {
-              "naam": "3000K",
-              "nummer": "30"
-            },
-            {
-              "naam": "4000K",
-              "nummer": "40"
-            }
-          ]
+          "kleuren": []
         },
         {
           "nummer": "51",
@@ -11770,7 +10820,7 @@
         },
         {
           "nummer": "21",
-          "naam": "ND-LED symmetrisch",
+          "naam": "ND-LED, symmetrisch",
           "isE27": false,
           "ltBeschrijving": "",
           "kleuren": [
@@ -11802,7 +10852,7 @@
         },
         {
           "nummer": "22",
-          "naam": "ND-LED asymmetrisch",
+          "naam": "ND-LED, asymmetrisch",
           "isE27": false,
           "ltBeschrijving": "",
           "kleuren": [
@@ -11834,7 +10884,7 @@
         },
         {
           "nummer": "41",
-          "naam": "FastFlex I",
+          "naam": "FastFlex I, asymmetrisch",
           "isE27": false,
           "ltBeschrijving": "",
           "kleuren": [
@@ -11866,7 +10916,7 @@
         },
         {
           "nummer": "42",
-          "naam": "FastFlex II",
+          "naam": "FastFlex II, asymmetrisch",
           "isE27": false,
           "ltBeschrijving": "",
           "kleuren": [
@@ -11898,7 +10948,7 @@
         },
         {
           "nummer": "43",
-          "naam": "FastFlex III",
+          "naam": "FastFlex III, asymmetrisch",
           "isE27": false,
           "ltBeschrijving": "",
           "kleuren": [
@@ -11930,7 +10980,7 @@
         },
         {
           "nummer": "44",
-          "naam": "FastFlex IV",
+          "naam": "FastFlex IV, asymmetrisch",
           "isE27": false,
           "ltBeschrijving": "",
           "kleuren": [
@@ -11962,7 +11012,7 @@
         },
         {
           "nummer": "45",
-          "naam": "FastFlex V",
+          "naam": "FastFlex V, symmetrisch",
           "isE27": false,
           "ltBeschrijving": "",
           "kleuren": [
@@ -11994,7 +11044,7 @@
         },
         {
           "nummer": "31",
-          "naam": "CircuLux symmetrisch",
+          "naam": "CircuLux, symmetrisch",
           "isE27": false,
           "ltBeschrijving": "",
           "kleuren": [
@@ -12026,7 +11076,7 @@
         },
         {
           "nummer": "32",
-          "naam": "CircuLux asymmetrisch",
+          "naam": "CircuLux, asymmetrisch",
           "isE27": false,
           "ltBeschrijving": "",
           "kleuren": [
@@ -12058,7 +11108,7 @@
         },
         {
           "nummer": "71",
-          "naam": "NU-LED symmetrisch",
+          "naam": "NU-LED met reflector, symmetrische spiegel",
           "isE27": false,
           "ltBeschrijving": "",
           "kleuren": [
@@ -12090,7 +11140,7 @@
         },
         {
           "nummer": "72",
-          "naam": "NU-LED asymmetrisch",
+          "naam": "NU-LED met reflector, asymmetrische spiegel",
           "isE27": false,
           "ltBeschrijving": "",
           "kleuren": [
@@ -12122,7 +11172,7 @@
         },
         {
           "nummer": "73",
-          "naam": "NU-LED met tube, symmetrisch",
+          "naam": "NU-LED met tube, symmetrische spiegel",
           "isE27": false,
           "ltBeschrijving": "",
           "kleuren": [
@@ -12154,7 +11204,7 @@
         },
         {
           "nummer": "74",
-          "naam": "NU-LED met tube, asymmetrisch",
+          "naam": "NU-LED met tube, asymmetrische spiegel",
           "isE27": false,
           "ltBeschrijving": "",
           "kleuren": [
@@ -12186,67 +11236,17 @@
         },
         {
           "nummer": "75",
-          "naam": "NU-LED RGBW symmetrisch",
+          "naam": "NU-LED RGBW, symmetrische spiegel",
           "isE27": false,
           "ltBeschrijving": "",
-          "kleuren": [
-            {
-              "naam": "2000K",
-              "nummer": "20"
-            },
-            {
-              "naam": "2200K",
-              "nummer": "22"
-            },
-            {
-              "naam": "2500K",
-              "nummer": "25"
-            },
-            {
-              "naam": "2700K",
-              "nummer": "27"
-            },
-            {
-              "naam": "3000K",
-              "nummer": "30"
-            },
-            {
-              "naam": "4000K",
-              "nummer": "40"
-            }
-          ]
+          "kleuren": []
         },
         {
           "nummer": "76",
-          "naam": "NU-LED RGBW asymmetrisch",
+          "naam": "NU-LED RGBW, asymmetrische spiegel",
           "isE27": false,
           "ltBeschrijving": "",
-          "kleuren": [
-            {
-              "naam": "2000K",
-              "nummer": "20"
-            },
-            {
-              "naam": "2200K",
-              "nummer": "22"
-            },
-            {
-              "naam": "2500K",
-              "nummer": "25"
-            },
-            {
-              "naam": "2700K",
-              "nummer": "27"
-            },
-            {
-              "naam": "3000K",
-              "nummer": "30"
-            },
-            {
-              "naam": "4000K",
-              "nummer": "40"
-            }
-          ]
+          "kleuren": []
         },
         {
           "nummer": "51",
@@ -12335,7 +11335,7 @@
         },
         {
           "nummer": "41",
-          "naam": "FastFlex I",
+          "naam": "FastFlex I, asymmetrisch",
           "isE27": false,
           "ltBeschrijving": "",
           "kleuren": [
@@ -12367,7 +11367,7 @@
         },
         {
           "nummer": "42",
-          "naam": "FastFlex II",
+          "naam": "FastFlex II, asymmetrisch",
           "isE27": false,
           "ltBeschrijving": "",
           "kleuren": [
@@ -12399,7 +11399,7 @@
         },
         {
           "nummer": "43",
-          "naam": "FastFlex III",
+          "naam": "FastFlex III, asymmetrisch",
           "isE27": false,
           "ltBeschrijving": "",
           "kleuren": [
@@ -12431,7 +11431,7 @@
         },
         {
           "nummer": "44",
-          "naam": "FastFlex IV",
+          "naam": "FastFlex IV, asymmetrisch",
           "isE27": false,
           "ltBeschrijving": "",
           "kleuren": [
@@ -12463,7 +11463,7 @@
         },
         {
           "nummer": "45",
-          "naam": "FastFlex V",
+          "naam": "FastFlex V, symmetrisch",
           "isE27": false,
           "ltBeschrijving": "",
           "kleuren": [
@@ -12495,7 +11495,7 @@
         },
         {
           "nummer": "31",
-          "naam": "CircuLux symmetrisch",
+          "naam": "CircuLux, symmetrisch",
           "isE27": false,
           "ltBeschrijving": "",
           "kleuren": [
@@ -12527,7 +11527,7 @@
         },
         {
           "nummer": "32",
-          "naam": "CircuLux asymmetrisch",
+          "naam": "CircuLux, asymmetrisch",
           "isE27": false,
           "ltBeschrijving": "",
           "kleuren": [
@@ -12559,7 +11559,7 @@
         },
         {
           "nummer": "71",
-          "naam": "NU-LED symmetrisch",
+          "naam": "NU-LED met reflector, symmetrische spiegel",
           "isE27": false,
           "ltBeschrijving": "",
           "kleuren": [
@@ -12591,7 +11591,7 @@
         },
         {
           "nummer": "72",
-          "naam": "NU-LED asymmetrisch",
+          "naam": "NU-LED met reflector, asymmetrische spiegel",
           "isE27": false,
           "ltBeschrijving": "",
           "kleuren": [
@@ -12623,7 +11623,7 @@
         },
         {
           "nummer": "73",
-          "naam": "NU-LED met tube, symmetrisch",
+          "naam": "NU-LED met tube, symmetrische spiegel",
           "isE27": false,
           "ltBeschrijving": "",
           "kleuren": [
@@ -12655,7 +11655,7 @@
         },
         {
           "nummer": "74",
-          "naam": "NU-LED met tube, asymmetrisch",
+          "naam": "NU-LED met tube, asymmetrische spiegel",
           "isE27": false,
           "ltBeschrijving": "",
           "kleuren": [
@@ -12687,67 +11687,17 @@
         },
         {
           "nummer": "75",
-          "naam": "NU-LED RGBW symmetrisch",
+          "naam": "NU-LED RGBW, symmetrische spiegel",
           "isE27": false,
           "ltBeschrijving": "",
-          "kleuren": [
-            {
-              "naam": "2000K",
-              "nummer": "20"
-            },
-            {
-              "naam": "2200K",
-              "nummer": "22"
-            },
-            {
-              "naam": "2500K",
-              "nummer": "25"
-            },
-            {
-              "naam": "2700K",
-              "nummer": "27"
-            },
-            {
-              "naam": "3000K",
-              "nummer": "30"
-            },
-            {
-              "naam": "4000K",
-              "nummer": "40"
-            }
-          ]
+          "kleuren": []
         },
         {
           "nummer": "76",
-          "naam": "NU-LED RGBW asymmetrisch",
+          "naam": "NU-LED RGBW, asymmetrische spiegel",
           "isE27": false,
           "ltBeschrijving": "",
-          "kleuren": [
-            {
-              "naam": "2000K",
-              "nummer": "20"
-            },
-            {
-              "naam": "2200K",
-              "nummer": "22"
-            },
-            {
-              "naam": "2500K",
-              "nummer": "25"
-            },
-            {
-              "naam": "2700K",
-              "nummer": "27"
-            },
-            {
-              "naam": "3000K",
-              "nummer": "30"
-            },
-            {
-              "naam": "4000K",
-              "nummer": "40"
-            }
-          ]
+          "kleuren": []
         },
         {
           "nummer": "51",
@@ -12836,7 +11786,7 @@
         },
         {
           "nummer": "41",
-          "naam": "FastFlex I",
+          "naam": "FastFlex I, asymmetrisch",
           "isE27": false,
           "ltBeschrijving": "",
           "kleuren": [
@@ -12868,7 +11818,7 @@
         },
         {
           "nummer": "42",
-          "naam": "FastFlex II",
+          "naam": "FastFlex II, asymmetrisch",
           "isE27": false,
           "ltBeschrijving": "",
           "kleuren": [
@@ -12900,7 +11850,7 @@
         },
         {
           "nummer": "43",
-          "naam": "FastFlex III",
+          "naam": "FastFlex III, asymmetrisch",
           "isE27": false,
           "ltBeschrijving": "",
           "kleuren": [
@@ -12932,7 +11882,7 @@
         },
         {
           "nummer": "44",
-          "naam": "FastFlex IV",
+          "naam": "FastFlex IV, asymmetrisch",
           "isE27": false,
           "ltBeschrijving": "",
           "kleuren": [
@@ -12964,7 +11914,7 @@
         },
         {
           "nummer": "45",
-          "naam": "FastFlex V",
+          "naam": "FastFlex V, symmetrisch",
           "isE27": false,
           "ltBeschrijving": "",
           "kleuren": [
@@ -12996,7 +11946,7 @@
         },
         {
           "nummer": "31",
-          "naam": "CircuLux symmetrisch",
+          "naam": "CircuLux, symmetrisch",
           "isE27": false,
           "ltBeschrijving": "",
           "kleuren": [
@@ -13028,7 +11978,7 @@
         },
         {
           "nummer": "32",
-          "naam": "CircuLux asymmetrisch",
+          "naam": "CircuLux, asymmetrisch",
           "isE27": false,
           "ltBeschrijving": "",
           "kleuren": [
@@ -13060,7 +12010,7 @@
         },
         {
           "nummer": "71",
-          "naam": "NU-LED symmetrisch",
+          "naam": "NU-LED met reflector, symmetrische spiegel",
           "isE27": false,
           "ltBeschrijving": "",
           "kleuren": [
@@ -13092,7 +12042,7 @@
         },
         {
           "nummer": "72",
-          "naam": "NU-LED asymmetrisch",
+          "naam": "NU-LED met reflector, asymmetrische spiegel",
           "isE27": false,
           "ltBeschrijving": "",
           "kleuren": [
@@ -13124,7 +12074,7 @@
         },
         {
           "nummer": "73",
-          "naam": "NU-LED met tube, symmetrisch",
+          "naam": "NU-LED met tube, symmetrische spiegel",
           "isE27": false,
           "ltBeschrijving": "",
           "kleuren": [
@@ -13156,7 +12106,7 @@
         },
         {
           "nummer": "74",
-          "naam": "NU-LED met tube, asymmetrisch",
+          "naam": "NU-LED met tube, asymmetrische spiegel",
           "isE27": false,
           "ltBeschrijving": "",
           "kleuren": [
@@ -13188,67 +12138,17 @@
         },
         {
           "nummer": "75",
-          "naam": "NU-LED RGBW symmetrisch",
+          "naam": "NU-LED RGBW, symmetrische spiegel",
           "isE27": false,
           "ltBeschrijving": "",
-          "kleuren": [
-            {
-              "naam": "2000K",
-              "nummer": "20"
-            },
-            {
-              "naam": "2200K",
-              "nummer": "22"
-            },
-            {
-              "naam": "2500K",
-              "nummer": "25"
-            },
-            {
-              "naam": "2700K",
-              "nummer": "27"
-            },
-            {
-              "naam": "3000K",
-              "nummer": "30"
-            },
-            {
-              "naam": "4000K",
-              "nummer": "40"
-            }
-          ]
+          "kleuren": []
         },
         {
           "nummer": "76",
-          "naam": "NU-LED RGBW asymmetrisch",
+          "naam": "NU-LED RGBW, asymmetrische spiegel",
           "isE27": false,
           "ltBeschrijving": "",
-          "kleuren": [
-            {
-              "naam": "2000K",
-              "nummer": "20"
-            },
-            {
-              "naam": "2200K",
-              "nummer": "22"
-            },
-            {
-              "naam": "2500K",
-              "nummer": "25"
-            },
-            {
-              "naam": "2700K",
-              "nummer": "27"
-            },
-            {
-              "naam": "3000K",
-              "nummer": "30"
-            },
-            {
-              "naam": "4000K",
-              "nummer": "40"
-            }
-          ]
+          "kleuren": []
         },
         {
           "nummer": "51",
@@ -13337,7 +12237,7 @@
         },
         {
           "nummer": "41",
-          "naam": "FastFlex I",
+          "naam": "FastFlex I, asymmetrisch",
           "isE27": false,
           "ltBeschrijving": "",
           "kleuren": [
@@ -13369,7 +12269,7 @@
         },
         {
           "nummer": "42",
-          "naam": "FastFlex II",
+          "naam": "FastFlex II, asymmetrisch",
           "isE27": false,
           "ltBeschrijving": "",
           "kleuren": [
@@ -13401,7 +12301,7 @@
         },
         {
           "nummer": "43",
-          "naam": "FastFlex III",
+          "naam": "FastFlex III, asymmetrisch",
           "isE27": false,
           "ltBeschrijving": "",
           "kleuren": [
@@ -13433,7 +12333,7 @@
         },
         {
           "nummer": "44",
-          "naam": "FastFlex IV",
+          "naam": "FastFlex IV, asymmetrisch",
           "isE27": false,
           "ltBeschrijving": "",
           "kleuren": [
@@ -13465,7 +12365,7 @@
         },
         {
           "nummer": "45",
-          "naam": "FastFlex V",
+          "naam": "FastFlex V, symmetrisch",
           "isE27": false,
           "ltBeschrijving": "",
           "kleuren": [
@@ -13497,7 +12397,7 @@
         },
         {
           "nummer": "31",
-          "naam": "CircuLux symmetrisch",
+          "naam": "CircuLux, symmetrisch",
           "isE27": false,
           "ltBeschrijving": "",
           "kleuren": [
@@ -13529,7 +12429,7 @@
         },
         {
           "nummer": "32",
-          "naam": "CircuLux asymmetrisch",
+          "naam": "CircuLux, asymmetrisch",
           "isE27": false,
           "ltBeschrijving": "",
           "kleuren": [
@@ -13582,7 +12482,7 @@
         },
         {
           "nummer": "41",
-          "naam": "FastFlex I",
+          "naam": "FastFlex I, asymmetrisch",
           "isE27": false,
           "ltBeschrijving": "",
           "kleuren": [
@@ -13614,7 +12514,7 @@
         },
         {
           "nummer": "42",
-          "naam": "FastFlex II",
+          "naam": "FastFlex II, asymmetrisch",
           "isE27": false,
           "ltBeschrijving": "",
           "kleuren": [
@@ -13646,7 +12546,7 @@
         },
         {
           "nummer": "43",
-          "naam": "FastFlex III",
+          "naam": "FastFlex III, asymmetrisch",
           "isE27": false,
           "ltBeschrijving": "",
           "kleuren": [
@@ -13678,7 +12578,7 @@
         },
         {
           "nummer": "44",
-          "naam": "FastFlex IV",
+          "naam": "FastFlex IV, asymmetrisch",
           "isE27": false,
           "ltBeschrijving": "",
           "kleuren": [
@@ -13710,7 +12610,7 @@
         },
         {
           "nummer": "45",
-          "naam": "FastFlex V",
+          "naam": "FastFlex V, symmetrisch",
           "isE27": false,
           "ltBeschrijving": "",
           "kleuren": [
