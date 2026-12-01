@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-20T12:58:56.916279",
+  "generatedAt": "2026-12-01T09:18:13.939297",
   "armaturen": [
     {
       "naam": "Alkmaar 1000",
@@ -12660,6 +12660,185 @@
               "nummer": "27"
             }
           ]
+        }
+      ]
+    }
+  ],
+  "dimregimes": [
+    {
+      "code": "1A",
+      "naam": "1A",
+      "stappen": [
+        {
+          "van": "AAN",
+          "tot": "00:00",
+          "niveau": 100
+        },
+        {
+          "van": "00:00",
+          "tot": "06:00",
+          "niveau": 70
+        },
+        {
+          "van": "06:00",
+          "tot": "UIT",
+          "niveau": 100
+        }
+      ]
+    },
+    {
+      "code": "2A",
+      "naam": "2A",
+      "stappen": [
+        {
+          "van": "AAN",
+          "tot": "00:00",
+          "niveau": 100
+        },
+        {
+          "van": "00:00",
+          "tot": "06:00",
+          "niveau": 50
+        },
+        {
+          "van": "06:00",
+          "tot": "UIT",
+          "niveau": 100
+        }
+      ]
+    },
+    {
+      "code": "3A",
+      "naam": "3A",
+      "stappen": [
+        {
+          "van": "AAN",
+          "tot": "22:00",
+          "niveau": 100
+        },
+        {
+          "van": "22:00",
+          "tot": "00:00",
+          "niveau": 70
+        },
+        {
+          "van": "00:00",
+          "tot": "05:00",
+          "niveau": 50
+        },
+        {
+          "van": "05:00",
+          "tot": "06:00",
+          "niveau": 70
+        },
+        {
+          "van": "06:00",
+          "tot": "UIT",
+          "niveau": 100
+        }
+      ]
+    },
+    {
+      "code": "4A",
+      "naam": "4A",
+      "stappen": [
+        {
+          "van": "AAN",
+          "tot": "20:00",
+          "niveau": 100
+        },
+        {
+          "van": "20:00",
+          "tot": "00:00",
+          "niveau": 70
+        },
+        {
+          "van": "00:00",
+          "tot": "05:00",
+          "niveau": 50
+        },
+        {
+          "van": "05:00",
+          "tot": "06:30",
+          "niveau": 70
+        },
+        {
+          "van": "06:30",
+          "tot": "UIT",
+          "niveau": 100
+        }
+      ]
+    },
+    {
+      "code": "5A",
+      "naam": "5A",
+      "stappen": [
+        {
+          "van": "AAN",
+          "tot": "23:00",
+          "niveau": 100
+        },
+        {
+          "van": "23:00",
+          "tot": "06:00",
+          "niveau": 70
+        },
+        {
+          "van": "06:00",
+          "tot": "UIT",
+          "niveau": 100
+        }
+      ]
+    },
+    {
+      "code": "Z1",
+      "naam": "Zoetermeer (Z1)",
+      "stappen": [
+        {
+          "van": "AAN",
+          "tot": "21:00",
+          "niveau": 100
+        },
+        {
+          "van": "21:00",
+          "tot": "23:00",
+          "niveau": 70
+        },
+        {
+          "van": "23:00",
+          "tot": "06:00",
+          "niveau": 50
+        },
+        {
+          "van": "06:00",
+          "tot": "07:00",
+          "niveau": 70
+        },
+        {
+          "van": "07:00",
+          "tot": "UIT",
+          "niveau": 100
+        }
+      ]
+    },
+    {
+      "code": "SPIE05",
+      "naam": "SPIE05",
+      "stappen": [
+        {
+          "van": "AAN",
+          "tot": "22:00",
+          "niveau": 100
+        },
+        {
+          "van": "22:00",
+          "tot": "06:30",
+          "niveau": 50
+        },
+        {
+          "van": "06:30",
+          "tot": "UIT",
+          "niveau": 100
         }
       ]
     }
